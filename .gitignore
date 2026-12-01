@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-static/
+.env
+*.log
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
