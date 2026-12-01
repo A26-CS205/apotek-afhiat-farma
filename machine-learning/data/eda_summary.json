@@ -1,0 +1,176 @@
+{
+  "data_status": {
+    "real_sales_days": 1,
+    "real_sales_date": "2026-11-05",
+    "real_sales_rows": 21,
+    "simulated_sales_days": 30,
+    "simulated_note": "Dataset 30 hari di sales_simulated_30d.csv adalah DATA SIMULASI untuk pelatihan model ML karena data penjualan riil baru tersedia 1 hari."
+  },
+  "inventory_overview": {
+    "total_sku": 62,
+    "total_stok_unit": 840,
+    "low_stock_count": 5,
+    "low_stock_items": [
+      {
+        "id_produk": "PRD018",
+        "nama_produk": "Captopril 25 mg",
+        "kategori": "Obat Tekanan",
+        "stok_saat_ini": 2,
+        "stok_minimum": 10,
+        "defisit": 8
+      },
+      {
+        "id_produk": "PRD007",
+        "nama_produk": "Ambroxol Tablet",
+        "kategori": "Obat Batuk Berdahak",
+        "stok_saat_ini": 3,
+        "stok_minimum": 10,
+        "defisit": 7
+      },
+      {
+        "id_produk": "PRD043",
+        "nama_produk": "Polident Freshmint 60gr",
+        "kategori": "Perawatan Gigi & Mulut",
+        "stok_saat_ini": 1,
+        "stok_minimum": 5,
+        "defisit": 4
+      },
+      {
+        "id_produk": "PRD044",
+        "nama_produk": "dexteem plus",
+        "kategori": "Obat Alergi & Radang",
+        "stok_saat_ini": 1,
+        "stok_minimum": 5,
+        "defisit": 4
+      },
+      {
+        "id_produk": "PRD047",
+        "nama_produk": "Anakonidin OBH 60 ml",
+        "kategori": "Obat Batuk Berdahak",
+        "stok_saat_ini": 4,
+        "stok_minimum": 6,
+        "defisit": 2
+      }
+    ],
+    "sku_missing_price_count": 20,
+    "categories_distribution": {
+      "Obat Nyeri": 11,
+      "Obat Tekanan": 8,
+      "Obat Batuk Berdahak": 8,
+      "Alat Kesehatan": 7,
+      "Obat Pencernaan": 5,
+      "Vitamin & Suplemen": 4,
+      "Perawatan & Minyak": 3,
+      "Obat Asam Urat": 2,
+      "Obat Kolestrol": 2,
+      "Obat Radang": 2,
+      "Obat Herbal": 2,
+      "Obat Kulit": 2,
+      "Anti Virus": 1,
+      "Obat Pengencer Darah": 1,
+      "Obat Vertigo": 1,
+      "Perawatan Gigi & Mulut": 1,
+      "Obat Alergi & Radang": 1,
+      "Obat Diabetes": 1
+    }
+  },
+  "suppliers_overview": {
+    "total_suppliers": 5,
+    "avg_lead_time_hari": 2.4
+  },
+  "real_sales_2026_11_05": {
+    "total_transactions": 17,
+    "total_units_sold": 21,
+    "total_revenue_rp": 285000,
+    "by_category": {
+      "Obat Pencernaan": {
+        "total_unit": 1,
+        "total_nominal": 10000
+      },
+      "Alat Kesehatan": {
+        "total_unit": 5,
+        "total_nominal": 49000
+      },
+      "Perawatan & Minyak": {
+        "total_unit": 3,
+        "total_nominal": 44000
+      },
+      "Vitamin & Suplemen": {
+        "total_unit": 3,
+        "total_nominal": 38000
+      },
+      "Obat Nyeri": {
+        "total_unit": 5,
+        "total_nominal": 71000
+      },
+      "Obat Batuk Berdahak": {
+        "total_unit": 3,
+        "total_nominal": 69000
+      },
+      "Obat Herbal": {
+        "total_unit": 1,
+        "total_nominal": 4000
+      }
+    }
+  },
+  "stock_out_damage_analysis": {
+    "total_stock_out_events": 9,
+    "total_damaged_units": 11
+  },
+  "simulated_30d_insights": {
+    "top_5_products": [
+      {
+        "id_produk": "PRD009",
+        "nama_produk": "Asam Mefenamat",
+        "total_30d_simulasi": 119
+      },
+      {
+        "id_produk": "PRD034",
+        "nama_produk": "vitacimin",
+        "total_30d_simulasi": 105
+      },
+      {
+        "id_produk": "PRD026",
+        "nama_produk": "neo rheumacyl",
+        "total_30d_simulasi": 104
+      },
+      {
+        "id_produk": "PRD007",
+        "nama_produk": "Ambroxol Tablet",
+        "total_30d_simulasi": 102
+      },
+      {
+        "id_produk": "PRD058",
+        "nama_produk": "ibuprofen 400 mg",
+        "total_30d_simulasi": 102
+      }
+    ],
+    "bottom_5_products": [
+      {
+        "id_produk": "PRD010",
+        "nama_produk": "Aspilets",
+        "total_30d_simulasi": 21
+      },
+      {
+        "id_produk": "PRD004",
+        "nama_produk": "Aciclovir 200 mg",
+        "total_30d_simulasi": 25
+      },
+      {
+        "id_produk": "PRD013",
+        "nama_produk": "Betahistine Maleate",
+        "total_30d_simulasi": 25
+      },
+      {
+        "id_produk": "PRD011",
+        "nama_produk": "Atorvastatin 10 mg",
+        "total_30d_simulasi": 28
+      },
+      {
+        "id_produk": "PRD043",
+        "nama_produk": "Polident Freshmint 60gr",
+        "total_30d_simulasi": 31
+      }
+    ]
+  }
+}

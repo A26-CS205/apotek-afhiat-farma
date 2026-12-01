@@ -1,0 +1,1861 @@
+tanggal,id_produk,nama_produk,kategori,jumlah_terjual,harga_satuan,total_penjualan,is_simulated
+2026-10-07,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-08,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-09,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-10,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-10-11,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-12,PRD001,Amlodipin 5mg,Obat Tekanan,0,5000,0,1
+2026-10-13,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-14,PRD001,Amlodipin 5mg,Obat Tekanan,0,5000,0,1
+2026-10-15,PRD001,Amlodipin 5mg,Obat Tekanan,4,5000,20000,1
+2026-10-16,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-17,PRD001,Amlodipin 5mg,Obat Tekanan,5,5000,25000,1
+2026-10-18,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-19,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-10-20,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-21,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-22,PRD001,Amlodipin 5mg,Obat Tekanan,0,5000,0,1
+2026-10-23,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-10-24,PRD001,Amlodipin 5mg,Obat Tekanan,4,5000,20000,1
+2026-10-25,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-26,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-27,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-10-28,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-10-29,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-10-30,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-31,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-11-01,PRD001,Amlodipin 5mg,Obat Tekanan,0,5000,0,1
+2026-11-02,PRD001,Amlodipin 5mg,Obat Tekanan,3,5000,15000,1
+2026-11-03,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-11-04,PRD001,Amlodipin 5mg,Obat Tekanan,2,5000,10000,1
+2026-11-05,PRD001,Amlodipin 5mg,Obat Tekanan,1,5000,5000,1
+2026-10-07,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-10-08,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-09,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-10,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-11,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-12,PRD002,Amlodipin 10 mg,Obat Tekanan,0,10000,0,1
+2026-10-13,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-14,PRD002,Amlodipin 10 mg,Obat Tekanan,4,10000,40000,1
+2026-10-15,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-16,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-17,PRD002,Amlodipin 10 mg,Obat Tekanan,4,10000,40000,1
+2026-10-18,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-10-19,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-10-20,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-21,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-22,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-23,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-24,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-25,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-26,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-27,PRD002,Amlodipin 10 mg,Obat Tekanan,3,10000,30000,1
+2026-10-28,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-10-29,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-10-30,PRD002,Amlodipin 10 mg,Obat Tekanan,4,10000,40000,1
+2026-10-31,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-11-01,PRD002,Amlodipin 10 mg,Obat Tekanan,1,10000,10000,1
+2026-11-02,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-11-03,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-11-04,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-11-05,PRD002,Amlodipin 10 mg,Obat Tekanan,2,10000,20000,1
+2026-10-07,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-08,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-09,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-10,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-11,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-12,PRD003,Acetylcystein,Obat Batuk Berdahak,0,15000,0,1
+2026-10-13,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-14,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-15,PRD003,Acetylcystein,Obat Batuk Berdahak,0,15000,0,1
+2026-10-16,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-17,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-18,PRD003,Acetylcystein,Obat Batuk Berdahak,3,15000,45000,1
+2026-10-19,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-20,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-21,PRD003,Acetylcystein,Obat Batuk Berdahak,3,15000,45000,1
+2026-10-22,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-23,PRD003,Acetylcystein,Obat Batuk Berdahak,1,15000,15000,1
+2026-10-24,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-25,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-26,PRD003,Acetylcystein,Obat Batuk Berdahak,3,15000,45000,1
+2026-10-27,PRD003,Acetylcystein,Obat Batuk Berdahak,4,15000,60000,1
+2026-10-28,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-10-29,PRD003,Acetylcystein,Obat Batuk Berdahak,0,15000,0,1
+2026-10-30,PRD003,Acetylcystein,Obat Batuk Berdahak,5,15000,75000,1
+2026-10-31,PRD003,Acetylcystein,Obat Batuk Berdahak,5,15000,75000,1
+2026-11-01,PRD003,Acetylcystein,Obat Batuk Berdahak,3,15000,45000,1
+2026-11-02,PRD003,Acetylcystein,Obat Batuk Berdahak,3,15000,45000,1
+2026-11-03,PRD003,Acetylcystein,Obat Batuk Berdahak,2,15000,30000,1
+2026-11-04,PRD003,Acetylcystein,Obat Batuk Berdahak,4,15000,60000,1
+2026-11-05,PRD003,Acetylcystein,Obat Batuk Berdahak,4,15000,60000,1
+2026-10-07,PRD004,Aciclovir 200 mg,Anti Virus,2,8000,16000,1
+2026-10-08,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-09,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-10,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-11,PRD004,Aciclovir 200 mg,Anti Virus,3,8000,24000,1
+2026-10-12,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-13,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-14,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-15,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-16,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-17,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-18,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-19,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-20,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-21,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-22,PRD004,Aciclovir 200 mg,Anti Virus,2,8000,16000,1
+2026-10-23,PRD004,Aciclovir 200 mg,Anti Virus,2,8000,16000,1
+2026-10-24,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-25,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-26,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-27,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-28,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-29,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-30,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-10-31,PRD004,Aciclovir 200 mg,Anti Virus,2,8000,16000,1
+2026-11-01,PRD004,Aciclovir 200 mg,Anti Virus,3,8000,24000,1
+2026-11-02,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-11-03,PRD004,Aciclovir 200 mg,Anti Virus,2,8000,16000,1
+2026-11-04,PRD004,Aciclovir 200 mg,Anti Virus,1,8000,8000,1
+2026-11-05,PRD004,Aciclovir 200 mg,Anti Virus,0,8000,0,1
+2026-10-07,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-10-08,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-09,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-10-10,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-11,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-10-12,PRD005,Allopurinol 100 mg,Obat Asam Urat,5,3000,15000,1
+2026-10-13,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-14,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-10-15,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-10-16,PRD005,Allopurinol 100 mg,Obat Asam Urat,5,3000,15000,1
+2026-10-17,PRD005,Allopurinol 100 mg,Obat Asam Urat,3,3000,9000,1
+2026-10-18,PRD005,Allopurinol 100 mg,Obat Asam Urat,3,3000,9000,1
+2026-10-19,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-20,PRD005,Allopurinol 100 mg,Obat Asam Urat,3,3000,9000,1
+2026-10-21,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-10-22,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-23,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-10-24,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-25,PRD005,Allopurinol 100 mg,Obat Asam Urat,3,3000,9000,1
+2026-10-26,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-10-27,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-10-28,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-10-29,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-30,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-31,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-11-01,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-11-02,PRD005,Allopurinol 100 mg,Obat Asam Urat,1,3000,3000,1
+2026-11-03,PRD005,Allopurinol 100 mg,Obat Asam Urat,0,3000,0,1
+2026-11-04,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-11-05,PRD005,Allopurinol 100 mg,Obat Asam Urat,2,3000,6000,1
+2026-10-07,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-08,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-09,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-10,PRD006,Allopurinol 300 mg,Obat Asam Urat,3,7000,21000,1
+2026-10-11,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-12,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-13,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-14,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-15,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-16,PRD006,Allopurinol 300 mg,Obat Asam Urat,3,7000,21000,1
+2026-10-17,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-18,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-19,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-20,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-21,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-22,PRD006,Allopurinol 300 mg,Obat Asam Urat,2,7000,14000,1
+2026-10-23,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-24,PRD006,Allopurinol 300 mg,Obat Asam Urat,2,7000,14000,1
+2026-10-25,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-26,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-27,PRD006,Allopurinol 300 mg,Obat Asam Urat,0,7000,0,1
+2026-10-28,PRD006,Allopurinol 300 mg,Obat Asam Urat,2,7000,14000,1
+2026-10-29,PRD006,Allopurinol 300 mg,Obat Asam Urat,4,7000,28000,1
+2026-10-30,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-31,PRD006,Allopurinol 300 mg,Obat Asam Urat,3,7000,21000,1
+2026-11-01,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-11-02,PRD006,Allopurinol 300 mg,Obat Asam Urat,2,7000,14000,1
+2026-11-03,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-11-04,PRD006,Allopurinol 300 mg,Obat Asam Urat,2,7000,14000,1
+2026-11-05,PRD006,Allopurinol 300 mg,Obat Asam Urat,1,7000,7000,1
+2026-10-07,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,3,3000,9000,1
+2026-10-08,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-09,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,1,3000,3000,1
+2026-10-10,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-11,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-12,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-13,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-14,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-15,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-16,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,6,3000,18000,1
+2026-10-17,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-18,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-19,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-20,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-21,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-22,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-23,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-24,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,3,3000,9000,1
+2026-10-25,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,6,3000,18000,1
+2026-10-26,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-27,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-10-28,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,2,3000,6000,1
+2026-10-29,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,1,3000,3000,1
+2026-10-30,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,8,3000,24000,1
+2026-10-31,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,10,3000,30000,1
+2026-11-01,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,3,3000,9000,1
+2026-11-02,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-11-03,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,4,3000,12000,1
+2026-11-04,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,0,3000,0,1
+2026-11-05,PRD007,Ambroxol Tablet,Obat Batuk Berdahak,5,3000,15000,1
+2026-10-07,PRD008,Antalgin Tablet,Obat Nyeri,2,5000,10000,1
+2026-10-08,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-10-09,PRD008,Antalgin Tablet,Obat Nyeri,5,5000,25000,1
+2026-10-10,PRD008,Antalgin Tablet,Obat Nyeri,2,5000,10000,1
+2026-10-11,PRD008,Antalgin Tablet,Obat Nyeri,2,5000,10000,1
+2026-10-12,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-10-13,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-10-14,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-10-15,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-10-16,PRD008,Antalgin Tablet,Obat Nyeri,7,5000,35000,1
+2026-10-17,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-10-18,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-10-19,PRD008,Antalgin Tablet,Obat Nyeri,6,5000,30000,1
+2026-10-20,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-21,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-22,PRD008,Antalgin Tablet,Obat Nyeri,0,5000,0,1
+2026-10-23,PRD008,Antalgin Tablet,Obat Nyeri,8,5000,40000,1
+2026-10-24,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-25,PRD008,Antalgin Tablet,Obat Nyeri,5,5000,25000,1
+2026-10-26,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-27,PRD008,Antalgin Tablet,Obat Nyeri,6,5000,30000,1
+2026-10-28,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-10-29,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-10-30,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-31,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-11-01,PRD008,Antalgin Tablet,Obat Nyeri,3,5000,15000,1
+2026-11-02,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-11-03,PRD008,Antalgin Tablet,Obat Nyeri,1,5000,5000,1
+2026-11-04,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-11-05,PRD008,Antalgin Tablet,Obat Nyeri,4,5000,20000,1
+2026-10-07,PRD009,Asam Mefenamat,Obat Nyeri,3,5000,15000,1
+2026-10-08,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-09,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-10-10,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-11,PRD009,Asam Mefenamat,Obat Nyeri,3,5000,15000,1
+2026-10-12,PRD009,Asam Mefenamat,Obat Nyeri,5,5000,25000,1
+2026-10-13,PRD009,Asam Mefenamat,Obat Nyeri,1,5000,5000,1
+2026-10-14,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-15,PRD009,Asam Mefenamat,Obat Nyeri,9,5000,45000,1
+2026-10-16,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-17,PRD009,Asam Mefenamat,Obat Nyeri,5,5000,25000,1
+2026-10-18,PRD009,Asam Mefenamat,Obat Nyeri,5,5000,25000,1
+2026-10-19,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-20,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-21,PRD009,Asam Mefenamat,Obat Nyeri,3,5000,15000,1
+2026-10-22,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-10-23,PRD009,Asam Mefenamat,Obat Nyeri,7,5000,35000,1
+2026-10-24,PRD009,Asam Mefenamat,Obat Nyeri,7,5000,35000,1
+2026-10-25,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-10-26,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-10-27,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-10-28,PRD009,Asam Mefenamat,Obat Nyeri,3,5000,15000,1
+2026-10-29,PRD009,Asam Mefenamat,Obat Nyeri,0,5000,0,1
+2026-10-30,PRD009,Asam Mefenamat,Obat Nyeri,7,5000,35000,1
+2026-10-31,PRD009,Asam Mefenamat,Obat Nyeri,6,5000,30000,1
+2026-11-01,PRD009,Asam Mefenamat,Obat Nyeri,2,5000,10000,1
+2026-11-02,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-11-03,PRD009,Asam Mefenamat,Obat Nyeri,7,5000,35000,1
+2026-11-04,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-11-05,PRD009,Asam Mefenamat,Obat Nyeri,4,5000,20000,1
+2026-10-07,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-08,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-09,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-10,PRD010,Aspilets,Obat Pengencer Darah,2,8000,16000,1
+2026-10-11,PRD010,Aspilets,Obat Pengencer Darah,4,8000,32000,1
+2026-10-12,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-13,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-14,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-15,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-16,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-17,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-18,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-19,PRD010,Aspilets,Obat Pengencer Darah,2,8000,16000,1
+2026-10-20,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-21,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-22,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-23,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-24,PRD010,Aspilets,Obat Pengencer Darah,2,8000,16000,1
+2026-10-25,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-26,PRD010,Aspilets,Obat Pengencer Darah,2,8000,16000,1
+2026-10-27,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-28,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-29,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-30,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-10-31,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-11-01,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-11-02,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-11-03,PRD010,Aspilets,Obat Pengencer Darah,1,8000,8000,1
+2026-11-04,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-11-05,PRD010,Aspilets,Obat Pengencer Darah,0,8000,0,1
+2026-10-07,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-08,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-09,PRD011,Atorvastatin 10 mg,Obat Kolestrol,3,27000,81000,1
+2026-10-10,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-11,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-12,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-13,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-14,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-15,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-16,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-17,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-18,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-19,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-20,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-21,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-22,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-23,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-24,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-25,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-26,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-10-27,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-28,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-10-29,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-30,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-31,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-11-01,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-11-02,PRD011,Atorvastatin 10 mg,Obat Kolestrol,1,27000,27000,1
+2026-11-03,PRD011,Atorvastatin 10 mg,Obat Kolestrol,0,27000,0,1
+2026-11-04,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-11-05,PRD011,Atorvastatin 10 mg,Obat Kolestrol,2,27000,54000,1
+2026-10-07,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-08,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-09,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-10,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-11,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-12,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-13,PRD012,Atorvastatin 20 mg,Obat Kolestrol,3,20000,60000,1
+2026-10-14,PRD012,Atorvastatin 20 mg,Obat Kolestrol,2,20000,40000,1
+2026-10-15,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-16,PRD012,Atorvastatin 20 mg,Obat Kolestrol,2,20000,40000,1
+2026-10-17,PRD012,Atorvastatin 20 mg,Obat Kolestrol,2,20000,40000,1
+2026-10-18,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-19,PRD012,Atorvastatin 20 mg,Obat Kolestrol,2,20000,40000,1
+2026-10-20,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-21,PRD012,Atorvastatin 20 mg,Obat Kolestrol,2,20000,40000,1
+2026-10-22,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-23,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-24,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-25,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-10-26,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-27,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-28,PRD012,Atorvastatin 20 mg,Obat Kolestrol,6,20000,120000,1
+2026-10-29,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-30,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-31,PRD012,Atorvastatin 20 mg,Obat Kolestrol,4,20000,80000,1
+2026-11-01,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-11-02,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-11-03,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-11-04,PRD012,Atorvastatin 20 mg,Obat Kolestrol,0,20000,0,1
+2026-11-05,PRD012,Atorvastatin 20 mg,Obat Kolestrol,1,20000,20000,1
+2026-10-07,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-08,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-09,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-10,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-11,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-12,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-13,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-14,PRD013,Betahistine Maleate,Obat Vertigo,2,8000,16000,1
+2026-10-15,PRD013,Betahistine Maleate,Obat Vertigo,2,8000,16000,1
+2026-10-16,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-17,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-18,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-19,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-20,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-21,PRD013,Betahistine Maleate,Obat Vertigo,2,8000,16000,1
+2026-10-22,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-23,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-24,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-25,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-26,PRD013,Betahistine Maleate,Obat Vertigo,3,8000,24000,1
+2026-10-27,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-28,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-29,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-30,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-10-31,PRD013,Betahistine Maleate,Obat Vertigo,1,8000,8000,1
+2026-11-01,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-11-02,PRD013,Betahistine Maleate,Obat Vertigo,2,8000,16000,1
+2026-11-03,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-11-04,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-11-05,PRD013,Betahistine Maleate,Obat Vertigo,0,8000,0,1
+2026-10-07,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-08,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-09,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-10,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-11,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-12,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-13,PRD014,Bisoprolol 5 mg,Obat Tekanan,5,10000,50000,1
+2026-10-14,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-15,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-16,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-17,PRD014,Bisoprolol 5 mg,Obat Tekanan,5,10000,50000,1
+2026-10-18,PRD014,Bisoprolol 5 mg,Obat Tekanan,5,10000,50000,1
+2026-10-19,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-20,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-21,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-22,PRD014,Bisoprolol 5 mg,Obat Tekanan,0,10000,0,1
+2026-10-23,PRD014,Bisoprolol 5 mg,Obat Tekanan,0,10000,0,1
+2026-10-24,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-25,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-26,PRD014,Bisoprolol 5 mg,Obat Tekanan,0,10000,0,1
+2026-10-27,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-28,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-10-29,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-30,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-10-31,PRD014,Bisoprolol 5 mg,Obat Tekanan,2,10000,20000,1
+2026-11-01,PRD014,Bisoprolol 5 mg,Obat Tekanan,0,10000,0,1
+2026-11-02,PRD014,Bisoprolol 5 mg,Obat Tekanan,1,10000,10000,1
+2026-11-03,PRD014,Bisoprolol 5 mg,Obat Tekanan,5,10000,50000,1
+2026-11-04,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-11-05,PRD014,Bisoprolol 5 mg,Obat Tekanan,3,10000,30000,1
+2026-10-07,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,2,15000,30000,1
+2026-10-08,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-09,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-10,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,5,15000,75000,1
+2026-10-11,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,6,15000,90000,1
+2026-10-12,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-10-13,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,3,15000,45000,1
+2026-10-14,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-15,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-16,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,4,15000,60000,1
+2026-10-17,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,4,15000,60000,1
+2026-10-18,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,2,15000,30000,1
+2026-10-19,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,3,15000,45000,1
+2026-10-20,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-10-21,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,2,15000,30000,1
+2026-10-22,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,5,15000,75000,1
+2026-10-23,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,3,15000,45000,1
+2026-10-24,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,3,15000,45000,1
+2026-10-25,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,2,15000,30000,1
+2026-10-26,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-27,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-10-28,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-10-29,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,4,15000,60000,1
+2026-10-30,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,2,15000,30000,1
+2026-10-31,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-11-01,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-11-02,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-11-03,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,3,15000,45000,1
+2026-11-04,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,1,15000,15000,1
+2026-11-05,PRD015,Candesartan 8 mg (dexa),Obat Tekanan,0,15000,0,1
+2026-10-07,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,0,25000,0,1
+2026-10-08,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-09,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,4,25000,100000,1
+2026-10-10,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,0,25000,0,1
+2026-10-11,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-12,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-13,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,0,25000,0,1
+2026-10-14,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,4,25000,100000,1
+2026-10-15,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-16,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-17,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,3,25000,75000,1
+2026-10-18,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,5,25000,125000,1
+2026-10-19,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-20,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-21,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-22,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-23,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-24,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,3,25000,75000,1
+2026-10-25,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-10-26,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-27,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,0,25000,0,1
+2026-10-28,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-29,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,3,25000,75000,1
+2026-10-30,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,4,25000,100000,1
+2026-10-31,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,0,25000,0,1
+2026-11-01,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-11-02,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-11-03,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,1,25000,25000,1
+2026-11-04,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,4,25000,100000,1
+2026-11-05,PRD016,Candesartan 8 mg (HJ),Obat Tekanan,2,25000,50000,1
+2026-10-07,PRD017,Candesartan 16mg (HJ),Obat Tekanan,2,50000,100000,1
+2026-10-08,PRD017,Candesartan 16mg (HJ),Obat Tekanan,2,50000,100000,1
+2026-10-09,PRD017,Candesartan 16mg (HJ),Obat Tekanan,3,50000,150000,1
+2026-10-10,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-11,PRD017,Candesartan 16mg (HJ),Obat Tekanan,3,50000,150000,1
+2026-10-12,PRD017,Candesartan 16mg (HJ),Obat Tekanan,2,50000,100000,1
+2026-10-13,PRD017,Candesartan 16mg (HJ),Obat Tekanan,0,50000,0,1
+2026-10-14,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-15,PRD017,Candesartan 16mg (HJ),Obat Tekanan,5,50000,250000,1
+2026-10-16,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-17,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-18,PRD017,Candesartan 16mg (HJ),Obat Tekanan,3,50000,150000,1
+2026-10-19,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-20,PRD017,Candesartan 16mg (HJ),Obat Tekanan,2,50000,100000,1
+2026-10-21,PRD017,Candesartan 16mg (HJ),Obat Tekanan,3,50000,150000,1
+2026-10-22,PRD017,Candesartan 16mg (HJ),Obat Tekanan,4,50000,200000,1
+2026-10-23,PRD017,Candesartan 16mg (HJ),Obat Tekanan,0,50000,0,1
+2026-10-24,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-25,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-26,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-27,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-28,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-29,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-30,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-10-31,PRD017,Candesartan 16mg (HJ),Obat Tekanan,3,50000,150000,1
+2026-11-01,PRD017,Candesartan 16mg (HJ),Obat Tekanan,5,50000,250000,1
+2026-11-02,PRD017,Candesartan 16mg (HJ),Obat Tekanan,1,50000,50000,1
+2026-11-03,PRD017,Candesartan 16mg (HJ),Obat Tekanan,0,50000,0,1
+2026-11-04,PRD017,Candesartan 16mg (HJ),Obat Tekanan,0,50000,0,1
+2026-11-05,PRD017,Candesartan 16mg (HJ),Obat Tekanan,0,50000,0,1
+2026-10-07,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-08,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-09,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-10,PRD018,Captopril 25 mg,Obat Tekanan,1,2000,2000,1
+2026-10-11,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-12,PRD018,Captopril 25 mg,Obat Tekanan,1,2000,2000,1
+2026-10-13,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-14,PRD018,Captopril 25 mg,Obat Tekanan,0,2000,0,1
+2026-10-15,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-16,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-17,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-18,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-19,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-20,PRD018,Captopril 25 mg,Obat Tekanan,0,2000,0,1
+2026-10-21,PRD018,Captopril 25 mg,Obat Tekanan,1,2000,2000,1
+2026-10-22,PRD018,Captopril 25 mg,Obat Tekanan,0,2000,0,1
+2026-10-23,PRD018,Captopril 25 mg,Obat Tekanan,1,2000,2000,1
+2026-10-24,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-25,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-26,PRD018,Captopril 25 mg,Obat Tekanan,1,2000,2000,1
+2026-10-27,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-28,PRD018,Captopril 25 mg,Obat Tekanan,3,2000,6000,1
+2026-10-29,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-30,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-10-31,PRD018,Captopril 25 mg,Obat Tekanan,4,2000,8000,1
+2026-11-01,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-11-02,PRD018,Captopril 25 mg,Obat Tekanan,6,2000,12000,1
+2026-11-03,PRD018,Captopril 25 mg,Obat Tekanan,0,2000,0,1
+2026-11-04,PRD018,Captopril 25 mg,Obat Tekanan,2,2000,4000,1
+2026-11-05,PRD018,Captopril 25 mg,Obat Tekanan,0,2000,0,1
+2026-10-07,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-10-08,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-09,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-10,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-11,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-12,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-13,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-14,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-15,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-16,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-17,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-18,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-19,PRD019,Captopril 50 mg,Obat Tekanan,3,3000,9000,1
+2026-10-20,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-21,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-10-22,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-23,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-24,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-10-25,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-10-26,PRD019,Captopril 50 mg,Obat Tekanan,4,3000,12000,1
+2026-10-27,PRD019,Captopril 50 mg,Obat Tekanan,2,3000,6000,1
+2026-10-28,PRD019,Captopril 50 mg,Obat Tekanan,3,3000,9000,1
+2026-10-29,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-10-30,PRD019,Captopril 50 mg,Obat Tekanan,3,3000,9000,1
+2026-10-31,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-11-01,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-11-02,PRD019,Captopril 50 mg,Obat Tekanan,4,3000,12000,1
+2026-11-03,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-11-04,PRD019,Captopril 50 mg,Obat Tekanan,1,3000,3000,1
+2026-11-05,PRD019,Captopril 50 mg,Obat Tekanan,0,3000,0,1
+2026-10-07,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-10-08,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-10-09,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-10,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-11,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-12,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-13,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-14,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-15,PRD020,"Carbidu 0,5mg",Obat Radang,4,3000,12000,1
+2026-10-16,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-10-17,PRD020,"Carbidu 0,5mg",Obat Radang,3,3000,9000,1
+2026-10-18,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-19,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-20,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-21,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-22,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-23,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-10-24,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-25,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-26,PRD020,"Carbidu 0,5mg",Obat Radang,3,3000,9000,1
+2026-10-27,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-28,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-29,PRD020,"Carbidu 0,5mg",Obat Radang,0,3000,0,1
+2026-10-30,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-10-31,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-11-01,PRD020,"Carbidu 0,5mg",Obat Radang,1,3000,3000,1
+2026-11-02,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-11-03,PRD020,"Carbidu 0,5mg",Obat Radang,2,3000,6000,1
+2026-11-04,PRD020,"Carbidu 0,5mg",Obat Radang,3,3000,9000,1
+2026-11-05,PRD020,"Carbidu 0,5mg",Obat Radang,4,3000,12000,1
+2026-10-07,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-08,PRD021,"Carbidu 0,75 mg",Obat Radang,3,5000,15000,1
+2026-10-09,PRD021,"Carbidu 0,75 mg",Obat Radang,4,5000,20000,1
+2026-10-10,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-11,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-12,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-13,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-14,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-15,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-16,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-17,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-18,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-10-19,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-20,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-21,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-10-22,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-10-23,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-24,PRD021,"Carbidu 0,75 mg",Obat Radang,6,5000,30000,1
+2026-10-25,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-26,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-10-27,PRD021,"Carbidu 0,75 mg",Obat Radang,3,5000,15000,1
+2026-10-28,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-10-29,PRD021,"Carbidu 0,75 mg",Obat Radang,4,5000,20000,1
+2026-10-30,PRD021,"Carbidu 0,75 mg",Obat Radang,3,5000,15000,1
+2026-10-31,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-11-01,PRD021,"Carbidu 0,75 mg",Obat Radang,0,5000,0,1
+2026-11-02,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-11-03,PRD021,"Carbidu 0,75 mg",Obat Radang,3,5000,15000,1
+2026-11-04,PRD021,"Carbidu 0,75 mg",Obat Radang,2,5000,10000,1
+2026-11-05,PRD021,"Carbidu 0,75 mg",Obat Radang,1,5000,5000,1
+2026-10-07,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-10-08,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-09,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-10-10,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-10-11,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-10-12,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-13,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-14,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-10-15,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-10-16,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-10-17,PRD022,entrostop tab,Obat Pencernaan,4,10000,40000,1
+2026-10-18,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-19,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-10-20,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-10-21,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-10-22,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-10-23,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-24,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-25,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-10-26,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-10-27,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-10-28,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-29,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-10-30,PRD022,entrostop tab,Obat Pencernaan,4,10000,40000,1
+2026-10-31,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-11-01,PRD022,entrostop tab,Obat Pencernaan,0,10000,0,1
+2026-11-02,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,1
+2026-11-03,PRD022,entrostop tab,Obat Pencernaan,3,10000,30000,1
+2026-11-04,PRD022,entrostop tab,Obat Pencernaan,2,10000,20000,1
+2026-11-05,PRD022,entrostop tab,Obat Pencernaan,1,10000,10000,0
+2026-10-07,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-08,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-10-09,PRD023,kassa steril,Alat Kesehatan,3,10000,30000,1
+2026-10-10,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-11,PRD023,kassa steril,Alat Kesehatan,3,10000,30000,1
+2026-10-12,PRD023,kassa steril,Alat Kesehatan,4,10000,40000,1
+2026-10-13,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-10-14,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-10-15,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-10-16,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-17,PRD023,kassa steril,Alat Kesehatan,3,10000,30000,1
+2026-10-18,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-19,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-20,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-10-21,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-22,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-23,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-24,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-25,PRD023,kassa steril,Alat Kesehatan,5,10000,50000,1
+2026-10-26,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-27,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-28,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-29,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-10-30,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-10-31,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-11-01,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-11-02,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,1
+2026-11-03,PRD023,kassa steril,Alat Kesehatan,0,10000,0,1
+2026-11-04,PRD023,kassa steril,Alat Kesehatan,2,10000,20000,1
+2026-11-05,PRD023,kassa steril,Alat Kesehatan,1,10000,10000,0
+2026-10-07,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-08,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-09,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,3,18000,54000,1
+2026-10-10,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-11,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-12,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-13,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,3,18000,54000,1
+2026-10-14,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-15,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-16,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-17,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-18,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-19,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-20,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-21,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-22,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-23,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-10-24,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-25,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,5,18000,90000,1
+2026-10-26,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,3,18000,54000,1
+2026-10-27,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-28,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-10-29,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-30,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-10-31,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,0,18000,0,1
+2026-11-01,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-11-02,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-11-03,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,1
+2026-11-04,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,2,18000,36000,1
+2026-11-05,PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,1,18000,18000,0
+2026-10-07,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-08,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-09,PRD025,sangobion,Vitamin & Suplemen,5,26000,130000,1
+2026-10-10,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-11,PRD025,sangobion,Vitamin & Suplemen,4,26000,104000,1
+2026-10-12,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-13,PRD025,sangobion,Vitamin & Suplemen,3,26000,78000,1
+2026-10-14,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-10-15,PRD025,sangobion,Vitamin & Suplemen,3,26000,78000,1
+2026-10-16,PRD025,sangobion,Vitamin & Suplemen,3,26000,78000,1
+2026-10-17,PRD025,sangobion,Vitamin & Suplemen,6,26000,156000,1
+2026-10-18,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-10-19,PRD025,sangobion,Vitamin & Suplemen,0,26000,0,1
+2026-10-20,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-21,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-22,PRD025,sangobion,Vitamin & Suplemen,3,26000,78000,1
+2026-10-23,PRD025,sangobion,Vitamin & Suplemen,3,26000,78000,1
+2026-10-24,PRD025,sangobion,Vitamin & Suplemen,6,26000,156000,1
+2026-10-25,PRD025,sangobion,Vitamin & Suplemen,4,26000,104000,1
+2026-10-26,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-10-27,PRD025,sangobion,Vitamin & Suplemen,8,26000,208000,1
+2026-10-28,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-10-29,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-10-30,PRD025,sangobion,Vitamin & Suplemen,2,26000,52000,1
+2026-10-31,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-11-01,PRD025,sangobion,Vitamin & Suplemen,4,26000,104000,1
+2026-11-02,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-11-03,PRD025,sangobion,Vitamin & Suplemen,9,26000,234000,1
+2026-11-04,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,1
+2026-11-05,PRD025,sangobion,Vitamin & Suplemen,1,26000,26000,0
+2026-10-07,PRD026,neo rheumacyl,Obat Nyeri,5,6000,30000,1
+2026-10-08,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-09,PRD026,neo rheumacyl,Obat Nyeri,3,6000,18000,1
+2026-10-10,PRD026,neo rheumacyl,Obat Nyeri,4,6000,24000,1
+2026-10-11,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-12,PRD026,neo rheumacyl,Obat Nyeri,4,6000,24000,1
+2026-10-13,PRD026,neo rheumacyl,Obat Nyeri,3,6000,18000,1
+2026-10-14,PRD026,neo rheumacyl,Obat Nyeri,5,6000,30000,1
+2026-10-15,PRD026,neo rheumacyl,Obat Nyeri,1,6000,6000,1
+2026-10-16,PRD026,neo rheumacyl,Obat Nyeri,4,6000,24000,1
+2026-10-17,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-18,PRD026,neo rheumacyl,Obat Nyeri,4,6000,24000,1
+2026-10-19,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-20,PRD026,neo rheumacyl,Obat Nyeri,1,6000,6000,1
+2026-10-21,PRD026,neo rheumacyl,Obat Nyeri,7,6000,42000,1
+2026-10-22,PRD026,neo rheumacyl,Obat Nyeri,3,6000,18000,1
+2026-10-23,PRD026,neo rheumacyl,Obat Nyeri,7,6000,42000,1
+2026-10-24,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-25,PRD026,neo rheumacyl,Obat Nyeri,3,6000,18000,1
+2026-10-26,PRD026,neo rheumacyl,Obat Nyeri,5,6000,30000,1
+2026-10-27,PRD026,neo rheumacyl,Obat Nyeri,9,6000,54000,1
+2026-10-28,PRD026,neo rheumacyl,Obat Nyeri,4,6000,24000,1
+2026-10-29,PRD026,neo rheumacyl,Obat Nyeri,5,6000,30000,1
+2026-10-30,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-10-31,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-11-01,PRD026,neo rheumacyl,Obat Nyeri,2,6000,12000,1
+2026-11-02,PRD026,neo rheumacyl,Obat Nyeri,6,6000,36000,1
+2026-11-03,PRD026,neo rheumacyl,Obat Nyeri,1,6000,6000,1
+2026-11-04,PRD026,neo rheumacyl,Obat Nyeri,3,6000,18000,1
+2026-11-05,PRD026,neo rheumacyl,Obat Nyeri,1,6000,6000,0
+2026-10-07,PRD027,Paramex tab,Obat Nyeri,1,3000,3000,1
+2026-10-08,PRD027,Paramex tab,Obat Nyeri,6,3000,18000,1
+2026-10-09,PRD027,Paramex tab,Obat Nyeri,1,3000,3000,1
+2026-10-10,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-11,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-10-12,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-13,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-10-14,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-15,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-16,PRD027,Paramex tab,Obat Nyeri,2,3000,6000,1
+2026-10-17,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-18,PRD027,Paramex tab,Obat Nyeri,2,3000,6000,1
+2026-10-19,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-10-20,PRD027,Paramex tab,Obat Nyeri,0,3000,0,1
+2026-10-21,PRD027,Paramex tab,Obat Nyeri,1,3000,3000,1
+2026-10-22,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-23,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-24,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-10-25,PRD027,Paramex tab,Obat Nyeri,2,3000,6000,1
+2026-10-26,PRD027,Paramex tab,Obat Nyeri,6,3000,18000,1
+2026-10-27,PRD027,Paramex tab,Obat Nyeri,4,3000,12000,1
+2026-10-28,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-10-29,PRD027,Paramex tab,Obat Nyeri,0,3000,0,1
+2026-10-30,PRD027,Paramex tab,Obat Nyeri,2,3000,6000,1
+2026-10-31,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-11-01,PRD027,Paramex tab,Obat Nyeri,2,3000,6000,1
+2026-11-02,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-11-03,PRD027,Paramex tab,Obat Nyeri,5,3000,15000,1
+2026-11-04,PRD027,Paramex tab,Obat Nyeri,3,3000,9000,1
+2026-11-05,PRD027,Paramex tab,Obat Nyeri,1,3000,3000,0
+2026-10-07,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-08,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-09,PRD028,minyak GPU 30 ml,Perawatan & Minyak,0,11000,0,1
+2026-10-10,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-11,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-12,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-13,PRD028,minyak GPU 30 ml,Perawatan & Minyak,0,11000,0,1
+2026-10-14,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-15,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-16,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-17,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-18,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-19,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-20,PRD028,minyak GPU 30 ml,Perawatan & Minyak,3,11000,33000,1
+2026-10-21,PRD028,minyak GPU 30 ml,Perawatan & Minyak,0,11000,0,1
+2026-10-22,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-23,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-24,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-25,PRD028,minyak GPU 30 ml,Perawatan & Minyak,0,11000,0,1
+2026-10-26,PRD028,minyak GPU 30 ml,Perawatan & Minyak,5,11000,55000,1
+2026-10-27,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-10-28,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-10-29,PRD028,minyak GPU 30 ml,Perawatan & Minyak,0,11000,0,1
+2026-10-30,PRD028,minyak GPU 30 ml,Perawatan & Minyak,3,11000,33000,1
+2026-10-31,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-11-01,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-11-02,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-11-03,PRD028,minyak GPU 30 ml,Perawatan & Minyak,2,11000,22000,1
+2026-11-04,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,1
+2026-11-05,PRD028,minyak GPU 30 ml,Perawatan & Minyak,1,11000,11000,0
+2026-10-07,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-08,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-09,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-10,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-11,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-12,PRD029,freshcare smash strong,Perawatan & Minyak,3,15000,45000,1
+2026-10-13,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-14,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-15,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-16,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-17,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-18,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-19,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-20,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-21,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-22,PRD029,freshcare smash strong,Perawatan & Minyak,3,15000,45000,1
+2026-10-23,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-24,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-25,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-10-26,PRD029,freshcare smash strong,Perawatan & Minyak,3,15000,45000,1
+2026-10-27,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-10-28,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-29,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-30,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-10-31,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-11-01,PRD029,freshcare smash strong,Perawatan & Minyak,5,15000,75000,1
+2026-11-02,PRD029,freshcare smash strong,Perawatan & Minyak,2,15000,30000,1
+2026-11-03,PRD029,freshcare smash strong,Perawatan & Minyak,0,15000,0,1
+2026-11-04,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,1
+2026-11-05,PRD029,freshcare smash strong,Perawatan & Minyak,1,15000,15000,0
+2026-10-07,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-08,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-09,PRD030,OBH Combi menthol,Obat Batuk Berdahak,7,20000,140000,1
+2026-10-10,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-11,PRD030,OBH Combi menthol,Obat Batuk Berdahak,4,20000,80000,1
+2026-10-12,PRD030,OBH Combi menthol,Obat Batuk Berdahak,0,20000,0,1
+2026-10-13,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-14,PRD030,OBH Combi menthol,Obat Batuk Berdahak,3,20000,60000,1
+2026-10-15,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-16,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-17,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-18,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-19,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-20,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-10-21,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-22,PRD030,OBH Combi menthol,Obat Batuk Berdahak,0,20000,0,1
+2026-10-23,PRD030,OBH Combi menthol,Obat Batuk Berdahak,4,20000,80000,1
+2026-10-24,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-25,PRD030,OBH Combi menthol,Obat Batuk Berdahak,3,20000,60000,1
+2026-10-26,PRD030,OBH Combi menthol,Obat Batuk Berdahak,4,20000,80000,1
+2026-10-27,PRD030,OBH Combi menthol,Obat Batuk Berdahak,3,20000,60000,1
+2026-10-28,PRD030,OBH Combi menthol,Obat Batuk Berdahak,4,20000,80000,1
+2026-10-29,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-10-30,PRD030,OBH Combi menthol,Obat Batuk Berdahak,3,20000,60000,1
+2026-10-31,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,1
+2026-11-01,PRD030,OBH Combi menthol,Obat Batuk Berdahak,2,20000,40000,1
+2026-11-02,PRD030,OBH Combi menthol,Obat Batuk Berdahak,3,20000,60000,1
+2026-11-03,PRD030,OBH Combi menthol,Obat Batuk Berdahak,0,20000,0,1
+2026-11-04,PRD030,OBH Combi menthol,Obat Batuk Berdahak,4,20000,80000,1
+2026-11-05,PRD030,OBH Combi menthol,Obat Batuk Berdahak,1,20000,20000,0
+2026-10-07,PRD031,Antangin cair,Obat Herbal,1,4000,4000,1
+2026-10-08,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-09,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-10,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-11,PRD031,Antangin cair,Obat Herbal,4,4000,16000,1
+2026-10-12,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-13,PRD031,Antangin cair,Obat Herbal,4,4000,16000,1
+2026-10-14,PRD031,Antangin cair,Obat Herbal,1,4000,4000,1
+2026-10-15,PRD031,Antangin cair,Obat Herbal,3,4000,12000,1
+2026-10-16,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-17,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-18,PRD031,Antangin cair,Obat Herbal,3,4000,12000,1
+2026-10-19,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-20,PRD031,Antangin cair,Obat Herbal,1,4000,4000,1
+2026-10-21,PRD031,Antangin cair,Obat Herbal,1,4000,4000,1
+2026-10-22,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-23,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-24,PRD031,Antangin cair,Obat Herbal,4,4000,16000,1
+2026-10-25,PRD031,Antangin cair,Obat Herbal,1,4000,4000,1
+2026-10-26,PRD031,Antangin cair,Obat Herbal,6,4000,24000,1
+2026-10-27,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-28,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-29,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-10-30,PRD031,Antangin cair,Obat Herbal,2,4000,8000,1
+2026-10-31,PRD031,Antangin cair,Obat Herbal,5,4000,20000,1
+2026-11-01,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-11-02,PRD031,Antangin cair,Obat Herbal,3,4000,12000,1
+2026-11-03,PRD031,Antangin cair,Obat Herbal,0,4000,0,1
+2026-11-04,PRD031,Antangin cair,Obat Herbal,3,4000,12000,1
+2026-11-05,PRD031,Antangin cair,Obat Herbal,1,4000,4000,0
+2026-10-07,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-08,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,3,22000,66000,1
+2026-10-09,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-10,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-11,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-12,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,4,22000,88000,1
+2026-10-13,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,0,22000,0,1
+2026-10-14,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-15,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-16,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-17,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-18,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,3,22000,66000,1
+2026-10-19,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,4,22000,88000,1
+2026-10-20,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-21,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-22,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-23,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,4,22000,88000,1
+2026-10-24,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,4,22000,88000,1
+2026-10-25,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-26,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,3,22000,66000,1
+2026-10-27,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-10-28,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-29,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-10-30,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,5,22000,110000,1
+2026-10-31,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,5,22000,110000,1
+2026-11-01,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,0,22000,0,1
+2026-11-02,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,2,22000,44000,1
+2026-11-03,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,0,22000,0,1
+2026-11-04,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,1
+2026-11-05,PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,1,22000,22000,0
+2026-10-07,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-08,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-09,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-10,PRD033,tespek (andalan),Alat Kesehatan,4,5000,20000,1
+2026-10-11,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-12,PRD033,tespek (andalan),Alat Kesehatan,5,5000,25000,1
+2026-10-13,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-14,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-15,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-16,PRD033,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-17,PRD033,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-18,PRD033,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-19,PRD033,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-20,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-21,PRD033,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-22,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-23,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-24,PRD033,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-25,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-26,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-27,PRD033,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-28,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-29,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-30,PRD033,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-31,PRD033,tespek (andalan),Alat Kesehatan,4,5000,20000,1
+2026-11-01,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-11-02,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-11-03,PRD033,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-11-04,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-11-05,PRD033,tespek (andalan),Alat Kesehatan,1,5000,5000,0
+2026-10-07,PRD034,vitacimin,Vitamin & Suplemen,6,2000,12000,1
+2026-10-08,PRD034,vitacimin,Vitamin & Suplemen,4,2000,8000,1
+2026-10-09,PRD034,vitacimin,Vitamin & Suplemen,1,2000,2000,1
+2026-10-10,PRD034,vitacimin,Vitamin & Suplemen,3,2000,6000,1
+2026-10-11,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-10-12,PRD034,vitacimin,Vitamin & Suplemen,5,2000,10000,1
+2026-10-13,PRD034,vitacimin,Vitamin & Suplemen,3,2000,6000,1
+2026-10-14,PRD034,vitacimin,Vitamin & Suplemen,4,2000,8000,1
+2026-10-15,PRD034,vitacimin,Vitamin & Suplemen,3,2000,6000,1
+2026-10-16,PRD034,vitacimin,Vitamin & Suplemen,7,2000,14000,1
+2026-10-17,PRD034,vitacimin,Vitamin & Suplemen,5,2000,10000,1
+2026-10-18,PRD034,vitacimin,Vitamin & Suplemen,9,2000,18000,1
+2026-10-19,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-10-20,PRD034,vitacimin,Vitamin & Suplemen,5,2000,10000,1
+2026-10-21,PRD034,vitacimin,Vitamin & Suplemen,4,2000,8000,1
+2026-10-22,PRD034,vitacimin,Vitamin & Suplemen,0,2000,0,1
+2026-10-23,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-10-24,PRD034,vitacimin,Vitamin & Suplemen,8,2000,16000,1
+2026-10-25,PRD034,vitacimin,Vitamin & Suplemen,1,2000,2000,1
+2026-10-26,PRD034,vitacimin,Vitamin & Suplemen,3,2000,6000,1
+2026-10-27,PRD034,vitacimin,Vitamin & Suplemen,1,2000,2000,1
+2026-10-28,PRD034,vitacimin,Vitamin & Suplemen,1,2000,2000,1
+2026-10-29,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-10-30,PRD034,vitacimin,Vitamin & Suplemen,4,2000,8000,1
+2026-10-31,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-11-01,PRD034,vitacimin,Vitamin & Suplemen,5,2000,10000,1
+2026-11-02,PRD034,vitacimin,Vitamin & Suplemen,3,2000,6000,1
+2026-11-03,PRD034,vitacimin,Vitamin & Suplemen,7,2000,14000,1
+2026-11-04,PRD034,vitacimin,Vitamin & Suplemen,2,2000,4000,1
+2026-11-05,PRD034,vitacimin,Vitamin & Suplemen,1,2000,2000,0
+2026-10-07,PRD035,counterpain 15 gr,Obat Nyeri,0,31000,0,1
+2026-10-08,PRD035,counterpain 15 gr,Obat Nyeri,1,31000,31000,1
+2026-10-09,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-10,PRD035,counterpain 15 gr,Obat Nyeri,2,31000,62000,1
+2026-10-11,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-12,PRD035,counterpain 15 gr,Obat Nyeri,1,31000,31000,1
+2026-10-13,PRD035,counterpain 15 gr,Obat Nyeri,2,31000,62000,1
+2026-10-14,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-15,PRD035,counterpain 15 gr,Obat Nyeri,2,31000,62000,1
+2026-10-16,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-17,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-18,PRD035,counterpain 15 gr,Obat Nyeri,2,31000,62000,1
+2026-10-19,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-20,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-21,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-22,PRD035,counterpain 15 gr,Obat Nyeri,1,31000,31000,1
+2026-10-23,PRD035,counterpain 15 gr,Obat Nyeri,5,31000,155000,1
+2026-10-24,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-25,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-26,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-10-27,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-28,PRD035,counterpain 15 gr,Obat Nyeri,6,31000,186000,1
+2026-10-29,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-10-30,PRD035,counterpain 15 gr,Obat Nyeri,1,31000,31000,1
+2026-10-31,PRD035,counterpain 15 gr,Obat Nyeri,3,31000,93000,1
+2026-11-01,PRD035,counterpain 15 gr,Obat Nyeri,2,31000,62000,1
+2026-11-02,PRD035,counterpain 15 gr,Obat Nyeri,0,31000,0,1
+2026-11-03,PRD035,counterpain 15 gr,Obat Nyeri,4,31000,124000,1
+2026-11-04,PRD035,counterpain 15 gr,Obat Nyeri,5,31000,155000,1
+2026-11-05,PRD035,counterpain 15 gr,Obat Nyeri,1,31000,31000,0
+2026-10-07,PRD036,salonpas hot,Obat Nyeri,3,8000,24000,1
+2026-10-08,PRD036,salonpas hot,Obat Nyeri,0,8000,0,1
+2026-10-09,PRD036,salonpas hot,Obat Nyeri,9,8000,72000,1
+2026-10-10,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-11,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-12,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-13,PRD036,salonpas hot,Obat Nyeri,3,8000,24000,1
+2026-10-14,PRD036,salonpas hot,Obat Nyeri,4,8000,32000,1
+2026-10-15,PRD036,salonpas hot,Obat Nyeri,1,8000,8000,1
+2026-10-16,PRD036,salonpas hot,Obat Nyeri,1,8000,8000,1
+2026-10-17,PRD036,salonpas hot,Obat Nyeri,4,8000,32000,1
+2026-10-18,PRD036,salonpas hot,Obat Nyeri,1,8000,8000,1
+2026-10-19,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-20,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-21,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-22,PRD036,salonpas hot,Obat Nyeri,1,8000,8000,1
+2026-10-23,PRD036,salonpas hot,Obat Nyeri,5,8000,40000,1
+2026-10-24,PRD036,salonpas hot,Obat Nyeri,6,8000,48000,1
+2026-10-25,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-26,PRD036,salonpas hot,Obat Nyeri,0,8000,0,1
+2026-10-27,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-28,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-10-29,PRD036,salonpas hot,Obat Nyeri,4,8000,32000,1
+2026-10-30,PRD036,salonpas hot,Obat Nyeri,4,8000,32000,1
+2026-10-31,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-11-01,PRD036,salonpas hot,Obat Nyeri,7,8000,56000,1
+2026-11-02,PRD036,salonpas hot,Obat Nyeri,2,8000,16000,1
+2026-11-03,PRD036,salonpas hot,Obat Nyeri,3,8000,24000,1
+2026-11-04,PRD036,salonpas hot,Obat Nyeri,6,8000,48000,1
+2026-11-05,PRD036,salonpas hot,Obat Nyeri,1,8000,8000,0
+2026-10-07,PRD037,sanmol syr,Obat Nyeri,2,23000,46000,1
+2026-10-08,PRD037,sanmol syr,Obat Nyeri,2,23000,46000,1
+2026-10-09,PRD037,sanmol syr,Obat Nyeri,6,23000,138000,1
+2026-10-10,PRD037,sanmol syr,Obat Nyeri,5,23000,115000,1
+2026-10-11,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-12,PRD037,sanmol syr,Obat Nyeri,5,23000,115000,1
+2026-10-13,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-14,PRD037,sanmol syr,Obat Nyeri,3,23000,69000,1
+2026-10-15,PRD037,sanmol syr,Obat Nyeri,0,23000,0,1
+2026-10-16,PRD037,sanmol syr,Obat Nyeri,3,23000,69000,1
+2026-10-17,PRD037,sanmol syr,Obat Nyeri,2,23000,46000,1
+2026-10-18,PRD037,sanmol syr,Obat Nyeri,2,23000,46000,1
+2026-10-19,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-20,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-21,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-10-22,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-23,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-10-24,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-10-25,PRD037,sanmol syr,Obat Nyeri,3,23000,69000,1
+2026-10-26,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-10-27,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-10-28,PRD037,sanmol syr,Obat Nyeri,3,23000,69000,1
+2026-10-29,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-10-30,PRD037,sanmol syr,Obat Nyeri,9,23000,207000,1
+2026-10-31,PRD037,sanmol syr,Obat Nyeri,4,23000,92000,1
+2026-11-01,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-11-02,PRD037,sanmol syr,Obat Nyeri,2,23000,46000,1
+2026-11-03,PRD037,sanmol syr,Obat Nyeri,3,23000,69000,1
+2026-11-04,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,1
+2026-11-05,PRD037,sanmol syr,Obat Nyeri,1,23000,23000,0
+2026-10-07,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,4,10000,40000,1
+2026-10-08,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,0,10000,0,1
+2026-10-09,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-10,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-11,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-12,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-13,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-14,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-15,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-16,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,3,10000,30000,1
+2026-10-17,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,7,10000,70000,1
+2026-10-18,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,4,10000,40000,1
+2026-10-19,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-20,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-21,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-22,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,0,10000,0,1
+2026-10-23,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,2,10000,20000,1
+2026-10-24,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,4,10000,40000,1
+2026-10-25,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,3,10000,30000,1
+2026-10-26,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,3,10000,30000,1
+2026-10-27,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,4,10000,40000,1
+2026-10-28,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,7,10000,70000,1
+2026-10-29,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-10-30,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,3,10000,30000,1
+2026-10-31,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-11-01,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,3,10000,30000,1
+2026-11-02,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,0,10000,0,1
+2026-11-03,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,1
+2026-11-04,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,4,10000,40000,1
+2026-11-05,PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,1,10000,10000,0
+2026-10-07,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-08,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-09,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-10,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-11,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-12,PRD039,tespek (Compact),Alat Kesehatan,3,27000,81000,1
+2026-10-13,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-14,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-15,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-16,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-17,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-18,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-19,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-20,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-21,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-22,PRD039,tespek (Compact),Alat Kesehatan,4,27000,108000,1
+2026-10-23,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-24,PRD039,tespek (Compact),Alat Kesehatan,2,27000,54000,1
+2026-10-25,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-26,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-27,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-28,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-29,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,1
+2026-10-30,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-10-31,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-11-01,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-11-02,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-11-03,PRD039,tespek (Compact),Alat Kesehatan,3,27000,81000,1
+2026-11-04,PRD039,tespek (Compact),Alat Kesehatan,0,27000,0,1
+2026-11-05,PRD039,tespek (Compact),Alat Kesehatan,1,27000,27000,0
+2026-10-07,PRD040,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-08,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-09,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-10,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-11,PRD040,tespek (andalan),Alat Kesehatan,4,5000,20000,1
+2026-10-12,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-13,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-14,PRD040,tespek (andalan),Alat Kesehatan,5,5000,25000,1
+2026-10-15,PRD040,tespek (andalan),Alat Kesehatan,4,5000,20000,1
+2026-10-16,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-17,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-18,PRD040,tespek (andalan),Alat Kesehatan,4,5000,20000,1
+2026-10-19,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-20,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-10-21,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-22,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-23,PRD040,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-24,PRD040,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-25,PRD040,tespek (andalan),Alat Kesehatan,3,5000,15000,1
+2026-10-26,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-27,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-28,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-29,PRD040,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-10-30,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-10-31,PRD040,tespek (andalan),Alat Kesehatan,0,5000,0,1
+2026-11-01,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-11-02,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-11-03,PRD040,tespek (andalan),Alat Kesehatan,2,5000,10000,1
+2026-11-04,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,1
+2026-11-05,PRD040,tespek (andalan),Alat Kesehatan,1,5000,5000,0
+2026-10-07,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-08,PRD041,sarung tangan,Alat Kesehatan,0,2000,0,1
+2026-10-09,PRD041,sarung tangan,Alat Kesehatan,3,2000,6000,1
+2026-10-10,PRD041,sarung tangan,Alat Kesehatan,5,2000,10000,1
+2026-10-11,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-12,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-10-13,PRD041,sarung tangan,Alat Kesehatan,0,2000,0,1
+2026-10-14,PRD041,sarung tangan,Alat Kesehatan,5,2000,10000,1
+2026-10-15,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-16,PRD041,sarung tangan,Alat Kesehatan,4,2000,8000,1
+2026-10-17,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-10-18,PRD041,sarung tangan,Alat Kesehatan,3,2000,6000,1
+2026-10-19,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-10-20,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-21,PRD041,sarung tangan,Alat Kesehatan,5,2000,10000,1
+2026-10-22,PRD041,sarung tangan,Alat Kesehatan,4,2000,8000,1
+2026-10-23,PRD041,sarung tangan,Alat Kesehatan,0,2000,0,1
+2026-10-24,PRD041,sarung tangan,Alat Kesehatan,0,2000,0,1
+2026-10-25,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-10-26,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-10-27,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-28,PRD041,sarung tangan,Alat Kesehatan,2,2000,4000,1
+2026-10-29,PRD041,sarung tangan,Alat Kesehatan,3,2000,6000,1
+2026-10-30,PRD041,sarung tangan,Alat Kesehatan,3,2000,6000,1
+2026-10-31,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,1
+2026-11-01,PRD041,sarung tangan,Alat Kesehatan,4,2000,8000,1
+2026-11-02,PRD041,sarung tangan,Alat Kesehatan,3,2000,6000,1
+2026-11-03,PRD041,sarung tangan,Alat Kesehatan,0,2000,0,1
+2026-11-04,PRD041,sarung tangan,Alat Kesehatan,4,2000,8000,1
+2026-11-05,PRD041,sarung tangan,Alat Kesehatan,1,2000,2000,0
+2026-10-07,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,2,27000,54000,1
+2026-10-08,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-09,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,3,27000,81000,1
+2026-10-10,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-10-11,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-12,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,3,27000,81000,1
+2026-10-13,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-14,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-10-15,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-16,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,3,27000,81000,1
+2026-10-17,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-18,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,2,27000,54000,1
+2026-10-19,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,2,27000,54000,1
+2026-10-20,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-21,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,2,27000,54000,1
+2026-10-22,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-23,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,0,27000,0,1
+2026-10-24,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-10-25,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-10-26,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-27,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-10-28,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,0,27000,0,1
+2026-10-29,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,1
+2026-10-30,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,0,27000,0,1
+2026-10-31,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,3,27000,81000,1
+2026-11-01,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,2,27000,54000,1
+2026-11-02,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,4,27000,108000,1
+2026-11-03,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,0,27000,0,1
+2026-11-04,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,0,27000,0,1
+2026-11-05,PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,1,27000,27000,0
+2026-10-07,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-08,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-09,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-10,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-11,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-12,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-13,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-14,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-15,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-16,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-17,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-18,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-19,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-20,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-21,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-22,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-23,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-10-24,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-25,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-26,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-27,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-28,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,2,0,0,1
+2026-10-29,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-30,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-31,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-11-01,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,3,0,0,1
+2026-11-02,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-11-03,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,1,0,0,1
+2026-11-04,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,3,0,0,1
+2026-11-05,PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,0,0,0,1
+2026-10-07,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-08,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-09,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-10,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-11,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-12,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-13,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-14,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-15,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-16,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-17,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-18,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-19,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-20,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-21,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-22,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-23,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-24,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-25,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-26,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-10-27,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-10-28,PRD044,dexteem plus,Obat Alergi & Radang,3,0,0,1
+2026-10-29,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-30,PRD044,dexteem plus,Obat Alergi & Radang,4,0,0,1
+2026-10-31,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-11-01,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-11-02,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-11-03,PRD044,dexteem plus,Obat Alergi & Radang,1,0,0,1
+2026-11-04,PRD044,dexteem plus,Obat Alergi & Radang,0,0,0,1
+2026-11-05,PRD044,dexteem plus,Obat Alergi & Radang,2,0,0,1
+2026-10-07,PRD045,kaditic tab,Obat Nyeri,5,0,0,1
+2026-10-08,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-09,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-10,PRD045,kaditic tab,Obat Nyeri,1,0,0,1
+2026-10-11,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-12,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-13,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-14,PRD045,kaditic tab,Obat Nyeri,1,0,0,1
+2026-10-15,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-16,PRD045,kaditic tab,Obat Nyeri,1,0,0,1
+2026-10-17,PRD045,kaditic tab,Obat Nyeri,5,0,0,1
+2026-10-18,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-19,PRD045,kaditic tab,Obat Nyeri,6,0,0,1
+2026-10-20,PRD045,kaditic tab,Obat Nyeri,5,0,0,1
+2026-10-21,PRD045,kaditic tab,Obat Nyeri,0,0,0,1
+2026-10-22,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-23,PRD045,kaditic tab,Obat Nyeri,0,0,0,1
+2026-10-24,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-25,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-26,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-27,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-28,PRD045,kaditic tab,Obat Nyeri,7,0,0,1
+2026-10-29,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-10-30,PRD045,kaditic tab,Obat Nyeri,4,0,0,1
+2026-10-31,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-11-01,PRD045,kaditic tab,Obat Nyeri,0,0,0,1
+2026-11-02,PRD045,kaditic tab,Obat Nyeri,1,0,0,1
+2026-11-03,PRD045,kaditic tab,Obat Nyeri,3,0,0,1
+2026-11-04,PRD045,kaditic tab,Obat Nyeri,4,0,0,1
+2026-11-05,PRD045,kaditic tab,Obat Nyeri,2,0,0,1
+2026-10-07,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-08,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-09,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-10,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-11,PRD046,betason-n,Obat Kulit,2,0,0,1
+2026-10-12,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-13,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-14,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-15,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-16,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-17,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-18,PRD046,betason-n,Obat Kulit,2,0,0,1
+2026-10-19,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-20,PRD046,betason-n,Obat Kulit,2,0,0,1
+2026-10-21,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-22,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-23,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-24,PRD046,betason-n,Obat Kulit,4,0,0,1
+2026-10-25,PRD046,betason-n,Obat Kulit,3,0,0,1
+2026-10-26,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-27,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-28,PRD046,betason-n,Obat Kulit,2,0,0,1
+2026-10-29,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-30,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-10-31,PRD046,betason-n,Obat Kulit,2,0,0,1
+2026-11-01,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-11-02,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-11-03,PRD046,betason-n,Obat Kulit,3,0,0,1
+2026-11-04,PRD046,betason-n,Obat Kulit,1,0,0,1
+2026-11-05,PRD046,betason-n,Obat Kulit,0,0,0,1
+2026-10-07,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,4,0,0,1
+2026-10-08,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-09,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-10,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-11,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-12,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-13,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-14,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,4,0,0,1
+2026-10-15,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,5,0,0,1
+2026-10-16,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-17,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-18,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-19,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,4,0,0,1
+2026-10-20,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,4,0,0,1
+2026-10-21,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-22,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-23,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-24,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-25,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,5,0,0,1
+2026-10-26,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,5,0,0,1
+2026-10-27,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-28,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-29,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-30,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,5,0,0,1
+2026-10-31,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,1,0,0,1
+2026-11-01,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,3,0,0,1
+2026-11-02,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,2,0,0,1
+2026-11-03,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,1,0,0,1
+2026-11-04,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,4,0,0,1
+2026-11-05,PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-07,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-08,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-09,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-10,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,6,0,0,1
+2026-10-11,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-12,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-13,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-14,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-15,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-16,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-17,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,6,0,0,1
+2026-10-18,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-19,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,3,0,0,1
+2026-10-20,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-21,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-22,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-23,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,5,0,0,1
+2026-10-24,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-25,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-26,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-27,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-28,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-10-29,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,4,0,0,1
+2026-10-30,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,0,0,0,1
+2026-10-31,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,6,0,0,1
+2026-11-01,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,6,0,0,1
+2026-11-02,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,2,0,0,1
+2026-11-03,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,5,0,0,1
+2026-11-04,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,7,0,0,1
+2026-11-05,PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,1,0,0,1
+2026-10-07,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-08,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-09,PRD049,Hada Angin,Obat Herbal,0,0,0,1
+2026-10-10,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-11,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-10-12,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-10-13,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-14,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-15,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-16,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-17,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-18,PRD049,Hada Angin,Obat Herbal,6,0,0,1
+2026-10-19,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-20,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-21,PRD049,Hada Angin,Obat Herbal,0,0,0,1
+2026-10-22,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-23,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-24,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-25,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-10-26,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-10-27,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-10-28,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-29,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-10-30,PRD049,Hada Angin,Obat Herbal,0,0,0,1
+2026-10-31,PRD049,Hada Angin,Obat Herbal,3,0,0,1
+2026-11-01,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-11-02,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-11-03,PRD049,Hada Angin,Obat Herbal,2,0,0,1
+2026-11-04,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-11-05,PRD049,Hada Angin,Obat Herbal,1,0,0,1
+2026-10-07,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-08,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-09,PRD050,Paramex tab,Obat Nyeri,3,0,0,1
+2026-10-10,PRD050,Paramex tab,Obat Nyeri,6,0,0,1
+2026-10-11,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-12,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-13,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-14,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-10-15,PRD050,Paramex tab,Obat Nyeri,3,0,0,1
+2026-10-16,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-17,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-10-18,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-10-19,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-10-20,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-21,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-22,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-23,PRD050,Paramex tab,Obat Nyeri,3,0,0,1
+2026-10-24,PRD050,Paramex tab,Obat Nyeri,3,0,0,1
+2026-10-25,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-10-26,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-27,PRD050,Paramex tab,Obat Nyeri,1,0,0,1
+2026-10-28,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-10-29,PRD050,Paramex tab,Obat Nyeri,4,0,0,1
+2026-10-30,PRD050,Paramex tab,Obat Nyeri,3,0,0,1
+2026-10-31,PRD050,Paramex tab,Obat Nyeri,5,0,0,1
+2026-11-01,PRD050,Paramex tab,Obat Nyeri,4,0,0,1
+2026-11-02,PRD050,Paramex tab,Obat Nyeri,4,0,0,1
+2026-11-03,PRD050,Paramex tab,Obat Nyeri,2,0,0,1
+2026-11-04,PRD050,Paramex tab,Obat Nyeri,0,0,0,1
+2026-11-05,PRD050,Paramex tab,Obat Nyeri,5,0,0,1
+2026-10-07,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,4,0,0,1
+2026-10-08,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,3,0,0,1
+2026-10-09,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-10,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-11,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,0,0,0,1
+2026-10-12,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-13,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-14,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-15,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-16,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-17,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-18,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-19,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,0,0,0,1
+2026-10-20,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-21,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,0,0,0,1
+2026-10-22,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,3,0,0,1
+2026-10-23,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,3,0,0,1
+2026-10-24,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,0,0,0,1
+2026-10-25,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-26,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-27,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-28,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-29,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-10-30,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-31,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,3,0,0,1
+2026-11-01,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-11-02,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,1,0,0,1
+2026-11-03,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,0,0,0,1
+2026-11-04,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,5,0,0,1
+2026-11-05,PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,2,0,0,1
+2026-10-07,PRD052,Pratifar 20 mg,Obat Pencernaan,5,0,0,1
+2026-10-08,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-09,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-10,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-10-11,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-12,PRD052,Pratifar 20 mg,Obat Pencernaan,0,0,0,1
+2026-10-13,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-14,PRD052,Pratifar 20 mg,Obat Pencernaan,0,0,0,1
+2026-10-15,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-10-16,PRD052,Pratifar 20 mg,Obat Pencernaan,0,0,0,1
+2026-10-17,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-10-18,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-19,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-20,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-21,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-22,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-23,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-24,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-25,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-26,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-10-27,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-28,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-10-29,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-30,PRD052,Pratifar 20 mg,Obat Pencernaan,5,0,0,1
+2026-10-31,PRD052,Pratifar 20 mg,Obat Pencernaan,0,0,0,1
+2026-11-01,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-11-02,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-11-03,PRD052,Pratifar 20 mg,Obat Pencernaan,2,0,0,1
+2026-11-04,PRD052,Pratifar 20 mg,Obat Pencernaan,1,0,0,1
+2026-11-05,PRD052,Pratifar 20 mg,Obat Pencernaan,3,0,0,1
+2026-10-07,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-08,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-09,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-10,PRD053,mirasic tab,Obat Nyeri,4,0,0,1
+2026-10-11,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-12,PRD053,mirasic tab,Obat Nyeri,4,0,0,1
+2026-10-13,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-14,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-15,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-16,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-17,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-18,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-19,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-20,PRD053,mirasic tab,Obat Nyeri,5,0,0,1
+2026-10-21,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-22,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-23,PRD053,mirasic tab,Obat Nyeri,12,0,0,1
+2026-10-24,PRD053,mirasic tab,Obat Nyeri,0,0,0,1
+2026-10-25,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-10-26,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-27,PRD053,mirasic tab,Obat Nyeri,0,0,0,1
+2026-10-28,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-10-29,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-30,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-31,PRD053,mirasic tab,Obat Nyeri,1,0,0,1
+2026-11-01,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-11-02,PRD053,mirasic tab,Obat Nyeri,4,0,0,1
+2026-11-03,PRD053,mirasic tab,Obat Nyeri,5,0,0,1
+2026-11-04,PRD053,mirasic tab,Obat Nyeri,2,0,0,1
+2026-11-05,PRD053,mirasic tab,Obat Nyeri,3,0,0,1
+2026-10-07,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-08,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-09,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-10,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-11,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-12,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-13,PRD054,pi kang shuang,Obat Kulit,2,0,0,1
+2026-10-14,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-15,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-16,PRD054,pi kang shuang,Obat Kulit,2,0,0,1
+2026-10-17,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-18,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-19,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-20,PRD054,pi kang shuang,Obat Kulit,3,0,0,1
+2026-10-21,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-22,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-23,PRD054,pi kang shuang,Obat Kulit,2,0,0,1
+2026-10-24,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-25,PRD054,pi kang shuang,Obat Kulit,3,0,0,1
+2026-10-26,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-27,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-28,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-29,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-10-30,PRD054,pi kang shuang,Obat Kulit,2,0,0,1
+2026-10-31,PRD054,pi kang shuang,Obat Kulit,2,0,0,1
+2026-11-01,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-11-02,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-11-03,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-11-04,PRD054,pi kang shuang,Obat Kulit,1,0,0,1
+2026-11-05,PRD054,pi kang shuang,Obat Kulit,0,0,0,1
+2026-10-07,PRD055,Sarung tangan nitrile,Alat Kesehatan,4,0,0,1
+2026-10-08,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-09,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-10-10,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-11,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-12,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-13,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-10-14,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-15,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-16,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-17,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-10-18,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-10-19,PRD055,Sarung tangan nitrile,Alat Kesehatan,3,0,0,1
+2026-10-20,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-21,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-22,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-23,PRD055,Sarung tangan nitrile,Alat Kesehatan,3,0,0,1
+2026-10-24,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-25,PRD055,Sarung tangan nitrile,Alat Kesehatan,4,0,0,1
+2026-10-26,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-27,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-10-28,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-10-29,PRD055,Sarung tangan nitrile,Alat Kesehatan,3,0,0,1
+2026-10-30,PRD055,Sarung tangan nitrile,Alat Kesehatan,4,0,0,1
+2026-10-31,PRD055,Sarung tangan nitrile,Alat Kesehatan,0,0,0,1
+2026-11-01,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-11-02,PRD055,Sarung tangan nitrile,Alat Kesehatan,1,0,0,1
+2026-11-03,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-11-04,PRD055,Sarung tangan nitrile,Alat Kesehatan,2,0,0,1
+2026-11-05,PRD055,Sarung tangan nitrile,Alat Kesehatan,3,0,0,1
+2026-10-07,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-08,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-09,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-10,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-11,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-12,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-13,PRD056,Sucralfate syr,Obat Pencernaan,3,0,0,1
+2026-10-14,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-15,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-16,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-17,PRD056,Sucralfate syr,Obat Pencernaan,3,0,0,1
+2026-10-18,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-19,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-20,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-21,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-22,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-23,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-24,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-25,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-26,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-27,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-28,PRD056,Sucralfate syr,Obat Pencernaan,0,0,0,1
+2026-10-29,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-10-30,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-31,PRD056,Sucralfate syr,Obat Pencernaan,3,0,0,1
+2026-11-01,PRD056,Sucralfate syr,Obat Pencernaan,2,0,0,1
+2026-11-02,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-11-03,PRD056,Sucralfate syr,Obat Pencernaan,4,0,0,1
+2026-11-04,PRD056,Sucralfate syr,Obat Pencernaan,3,0,0,1
+2026-11-05,PRD056,Sucralfate syr,Obat Pencernaan,1,0,0,1
+2026-10-07,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-08,PRD057,polisylane tab,Obat Pencernaan,3,0,0,1
+2026-10-09,PRD057,polisylane tab,Obat Pencernaan,4,0,0,1
+2026-10-10,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-11,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-12,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-13,PRD057,polisylane tab,Obat Pencernaan,3,0,0,1
+2026-10-14,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-15,PRD057,polisylane tab,Obat Pencernaan,0,0,0,1
+2026-10-16,PRD057,polisylane tab,Obat Pencernaan,7,0,0,1
+2026-10-17,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-18,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-19,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-20,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-21,PRD057,polisylane tab,Obat Pencernaan,4,0,0,1
+2026-10-22,PRD057,polisylane tab,Obat Pencernaan,4,0,0,1
+2026-10-23,PRD057,polisylane tab,Obat Pencernaan,4,0,0,1
+2026-10-24,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-25,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-26,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-27,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-28,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-29,PRD057,polisylane tab,Obat Pencernaan,3,0,0,1
+2026-10-30,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-10-31,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-11-01,PRD057,polisylane tab,Obat Pencernaan,2,0,0,1
+2026-11-02,PRD057,polisylane tab,Obat Pencernaan,3,0,0,1
+2026-11-03,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-11-04,PRD057,polisylane tab,Obat Pencernaan,4,0,0,1
+2026-11-05,PRD057,polisylane tab,Obat Pencernaan,1,0,0,1
+2026-10-07,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-08,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-09,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-10,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-11,PRD058,ibuprofen 400 mg,Obat Nyeri,4,0,0,1
+2026-10-12,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-13,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-14,PRD058,ibuprofen 400 mg,Obat Nyeri,1,0,0,1
+2026-10-15,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-16,PRD058,ibuprofen 400 mg,Obat Nyeri,1,0,0,1
+2026-10-17,PRD058,ibuprofen 400 mg,Obat Nyeri,1,0,0,1
+2026-10-18,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-19,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-20,PRD058,ibuprofen 400 mg,Obat Nyeri,9,0,0,1
+2026-10-21,PRD058,ibuprofen 400 mg,Obat Nyeri,6,0,0,1
+2026-10-22,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-23,PRD058,ibuprofen 400 mg,Obat Nyeri,6,0,0,1
+2026-10-24,PRD058,ibuprofen 400 mg,Obat Nyeri,7,0,0,1
+2026-10-25,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-26,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-27,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-10-28,PRD058,ibuprofen 400 mg,Obat Nyeri,4,0,0,1
+2026-10-29,PRD058,ibuprofen 400 mg,Obat Nyeri,4,0,0,1
+2026-10-30,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-10-31,PRD058,ibuprofen 400 mg,Obat Nyeri,5,0,0,1
+2026-11-01,PRD058,ibuprofen 400 mg,Obat Nyeri,9,0,0,1
+2026-11-02,PRD058,ibuprofen 400 mg,Obat Nyeri,3,0,0,1
+2026-11-03,PRD058,ibuprofen 400 mg,Obat Nyeri,4,0,0,1
+2026-11-04,PRD058,ibuprofen 400 mg,Obat Nyeri,2,0,0,1
+2026-11-05,PRD058,ibuprofen 400 mg,Obat Nyeri,1,0,0,1
+2026-10-07,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-08,PRD059,metformin 500 mg,Obat Diabetes,4,0,0,1
+2026-10-09,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-10,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-11,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-12,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-13,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-14,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-15,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-16,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-17,PRD059,metformin 500 mg,Obat Diabetes,3,0,0,1
+2026-10-18,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-19,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-20,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-21,PRD059,metformin 500 mg,Obat Diabetes,2,0,0,1
+2026-10-22,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-23,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-24,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-25,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-10-26,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-27,PRD059,metformin 500 mg,Obat Diabetes,2,0,0,1
+2026-10-28,PRD059,metformin 500 mg,Obat Diabetes,2,0,0,1
+2026-10-29,PRD059,metformin 500 mg,Obat Diabetes,3,0,0,1
+2026-10-30,PRD059,metformin 500 mg,Obat Diabetes,2,0,0,1
+2026-10-31,PRD059,metformin 500 mg,Obat Diabetes,2,0,0,1
+2026-11-01,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-11-02,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-11-03,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-11-04,PRD059,metformin 500 mg,Obat Diabetes,1,0,0,1
+2026-11-05,PRD059,metformin 500 mg,Obat Diabetes,0,0,0,1
+2026-10-07,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-08,PRD060,bisolvon kids syr,Obat Batuk Berdahak,3,0,0,1
+2026-10-09,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-10,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-11,PRD060,bisolvon kids syr,Obat Batuk Berdahak,0,0,0,1
+2026-10-12,PRD060,bisolvon kids syr,Obat Batuk Berdahak,0,0,0,1
+2026-10-13,PRD060,bisolvon kids syr,Obat Batuk Berdahak,3,0,0,1
+2026-10-14,PRD060,bisolvon kids syr,Obat Batuk Berdahak,3,0,0,1
+2026-10-15,PRD060,bisolvon kids syr,Obat Batuk Berdahak,3,0,0,1
+2026-10-16,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-17,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-18,PRD060,bisolvon kids syr,Obat Batuk Berdahak,5,0,0,1
+2026-10-19,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-20,PRD060,bisolvon kids syr,Obat Batuk Berdahak,4,0,0,1
+2026-10-21,PRD060,bisolvon kids syr,Obat Batuk Berdahak,0,0,0,1
+2026-10-22,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-23,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-24,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-10-25,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-26,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-27,PRD060,bisolvon kids syr,Obat Batuk Berdahak,1,0,0,1
+2026-10-28,PRD060,bisolvon kids syr,Obat Batuk Berdahak,4,0,0,1
+2026-10-29,PRD060,bisolvon kids syr,Obat Batuk Berdahak,3,0,0,1
+2026-10-30,PRD060,bisolvon kids syr,Obat Batuk Berdahak,4,0,0,1
+2026-10-31,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-11-01,PRD060,bisolvon kids syr,Obat Batuk Berdahak,0,0,0,1
+2026-11-02,PRD060,bisolvon kids syr,Obat Batuk Berdahak,6,0,0,1
+2026-11-03,PRD060,bisolvon kids syr,Obat Batuk Berdahak,5,0,0,1
+2026-11-04,PRD060,bisolvon kids syr,Obat Batuk Berdahak,2,0,0,1
+2026-11-05,PRD060,bisolvon kids syr,Obat Batuk Berdahak,0,0,0,1
+2026-10-07,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-08,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-09,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-10,PRD061,freshmag 200 ml,Obat Pencernaan,4,0,0,1
+2026-10-11,PRD061,freshmag 200 ml,Obat Pencernaan,3,0,0,1
+2026-10-12,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-13,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-14,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-15,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-16,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-17,PRD061,freshmag 200 ml,Obat Pencernaan,0,0,0,1
+2026-10-18,PRD061,freshmag 200 ml,Obat Pencernaan,6,0,0,1
+2026-10-19,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-20,PRD061,freshmag 200 ml,Obat Pencernaan,3,0,0,1
+2026-10-21,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-22,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-23,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-24,PRD061,freshmag 200 ml,Obat Pencernaan,3,0,0,1
+2026-10-25,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-26,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-27,PRD061,freshmag 200 ml,Obat Pencernaan,2,0,0,1
+2026-10-28,PRD061,freshmag 200 ml,Obat Pencernaan,0,0,0,1
+2026-10-29,PRD061,freshmag 200 ml,Obat Pencernaan,3,0,0,1
+2026-10-30,PRD061,freshmag 200 ml,Obat Pencernaan,6,0,0,1
+2026-10-31,PRD061,freshmag 200 ml,Obat Pencernaan,4,0,0,1
+2026-11-01,PRD061,freshmag 200 ml,Obat Pencernaan,5,0,0,1
+2026-11-02,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-11-03,PRD061,freshmag 200 ml,Obat Pencernaan,3,0,0,1
+2026-11-04,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-11-05,PRD061,freshmag 200 ml,Obat Pencernaan,1,0,0,1
+2026-10-07,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-10-08,PRD062,zymuno 200 ml,Vitamin & Suplemen,0,0,0,1
+2026-10-09,PRD062,zymuno 200 ml,Vitamin & Suplemen,6,0,0,1
+2026-10-10,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-11,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-10-12,PRD062,zymuno 200 ml,Vitamin & Suplemen,3,0,0,1
+2026-10-13,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-14,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-10-15,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-10-16,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-17,PRD062,zymuno 200 ml,Vitamin & Suplemen,3,0,0,1
+2026-10-18,PRD062,zymuno 200 ml,Vitamin & Suplemen,3,0,0,1
+2026-10-19,PRD062,zymuno 200 ml,Vitamin & Suplemen,3,0,0,1
+2026-10-20,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-10-21,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-10-22,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-23,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-10-24,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-10-25,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-10-26,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-27,PRD062,zymuno 200 ml,Vitamin & Suplemen,3,0,0,1
+2026-10-28,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-29,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-10-30,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-10-31,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-11-01,PRD062,zymuno 200 ml,Vitamin & Suplemen,1,0,0,1
+2026-11-02,PRD062,zymuno 200 ml,Vitamin & Suplemen,5,0,0,1
+2026-11-03,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1
+2026-11-04,PRD062,zymuno 200 ml,Vitamin & Suplemen,4,0,0,1
+2026-11-05,PRD062,zymuno 200 ml,Vitamin & Suplemen,2,0,0,1

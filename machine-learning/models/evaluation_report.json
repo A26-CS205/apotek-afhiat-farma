@@ -1,0 +1,32 @@
+{
+  "trained_on_simulated_data": true,
+  "disclaimer": "Metrik evaluasi dihitung pada dataset simulasi 30 hari (sales_simulated_30d.csv) karena data riil Apotek Afhiat Farma baru tersedia 1 hari (2026-11-05). Tidak diklaim sebagai performa data produksi.",
+  "split": {
+    "method": "chronological",
+    "train_rows": 992,
+    "test_rows": 434,
+    "train_days": "2026-10-14 s/d 2026-10-29",
+    "test_days": "2026-10-30 s/d 2026-11-05"
+  },
+  "models_comparison": [
+    {
+      "model": "MovingAverage_7d_Baseline",
+      "mae": 1.3371,
+      "rmse": 1.7318,
+      "r2": 0.0513
+    },
+    {
+      "model": "Ridge",
+      "mae": 1.3016,
+      "rmse": 1.6687,
+      "r2": 0.1191
+    },
+    {
+      "model": "RandomForest",
+      "mae": 1.3298,
+      "rmse": 1.7049,
+      "r2": 0.0805
+    }
+  ],
+  "selected_best_model": "Ridge"
+}

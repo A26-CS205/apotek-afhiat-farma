@@ -1,0 +1,30 @@
+tanggal,jenis,referensi,id_produk,nama_produk,perubahan_stok,satuan_norm,tanggal_kedaluwarsa,alasan_atau_supplier,keterangan
+2026-11-04,stok_masuk,IN-1,PRD043,Polident Freshmint 60gr,2,tube,2028-08-15,PT. IBS,Masuk dari PT. IBS
+2026-11-04,stok_masuk,IN-2,PRD044,dexteem plus,1,box,2028-08-16,PT. IBS,Masuk dari PT. IBS
+2026-11-04,stok_masuk,IN-3,PRD045,kaditic tab,1,box,2028-08-17,PT. IBS,Masuk dari PT. IBS
+2026-11-04,stok_masuk,IN-4,PRD046,betason-n,2,tube,2028-08-18,PT. IBS,Masuk dari PT. IBS
+2026-11-04,stok_masuk,IN-5,PRD047,Anakonidin OBH 60 ml,6,btl,2028-08-19,PT. Marga,Masuk dari PT. Marga
+2026-11-04,stok_masuk,IN-6,PRD048,Anakonidin OBH 30 ml,6,btl,2028-08-20,PT. Marga,Masuk dari PT. Marga
+2026-11-04,stok_masuk,IN-7,PRD049,Hada Angin,1,box,2028-08-21,PT. Marga,Masuk dari PT. Marga
+2026-11-04,stok_masuk,IN-8,PRD050,Paramex tab,1,box,2028-08-22,PT. Marga,Masuk dari PT. Marga
+2026-11-05,stok_masuk,IN-10,PRD052,Pratifar 20 mg,1,box,2028-08-24,PT. Cahaya Sintesa,Masuk dari PT. Cahaya Sintesa
+2026-11-05,stok_masuk,IN-11,PRD053,mirasic tab,1,box,2028-08-25,PT. Cahaya Sintesa,Masuk dari PT. Cahaya Sintesa
+2026-11-05,stok_masuk,IN-12,PRD054,pi kang shuang,5,tube,2028-08-26,PT. Cahaya Sintesa,Masuk dari PT. Cahaya Sintesa
+2026-11-05,stok_masuk,IN-13,PRD055,Sarung tangan nitrile,1,box,2028-08-27,PT. SPM,Masuk dari PT. SPM
+2026-11-05,stok_masuk,IN-14,PRD056,Sucralfate syr,4,btl,2028-08-28,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-15,PRD057,polisylane tab,1,box,2028-08-29,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-16,PRD058,ibuprofen 400 mg,1,box,2028-08-30,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-17,PRD059,metformin 500 mg,1,box,2028-08-31,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-18,PRD060,bisolvon kids syr,1,btl,2028-09-01,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-19,PRD061,freshmag 200 ml,1,btl,2028-09-02,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-20,PRD062,zymuno 200 ml,1,btl,2028-09-03,PT. MSA,Masuk dari PT. MSA
+2026-11-05,stok_masuk,IN-9,PRD051,"Hansaplast Roll 1,25 cm",10,pcs,2028-08-23,PT. Cahaya Sintesa,Masuk dari PT. Cahaya Sintesa
+2026-11-05,stok_keluar,OUT-1,PRD043,Polident Freshmint 60gr,-1,tube,2028-08-15,rusak,Barang rusak - kemasan penyok
+2026-11-05,stok_keluar,OUT-2,PRD044,dexteem plus,-1,box,2028-10-20,rusak,Barang rusak - kemasan sobek
+2026-11-08,stok_keluar,OUT-3,PRD045,kaditic tab,-1,box,2028-09-12,rusak,Barang rusak - kemasan basah
+2026-11-09,stok_keluar,OUT-4,PRD046,betason-n,-1,tube,2028-11-25,rusak,Barang rusak - segel kemasan terbuka
+2026-11-10,stok_keluar,OUT-5,PRD047,Anakonidin OBH 60 ml,-2,btl,2028-07-10,rusak,Barang rusak - botol bocor
+2026-11-10,stok_keluar,OUT-6,PRD048,Anakonidin OBH 30 ml,-1,btl,2028-12-18,rusak,Barang rusak - tutup botol rusak
+2026-11-10,stok_keluar,OUT-7,PRD049,Hada Angin,-1,box,2028-06-05,rusak,Barang rusak - kemasan penyok
+2026-11-10,stok_keluar,OUT-8,PRD050,Paramex tab,-1,box,2028-10-22,rusak,Barang rusak - kemasan robek
+2026-11-10,stok_keluar,OUT-9,PRD051,"Hansaplast Roll 1,25 cm",-2,pcs,2028-09-14,rusak,Barang rusak - kondisi produk tidak layak jual

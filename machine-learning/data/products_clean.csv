@@ -1,0 +1,63 @@
+id_produk,nama_produk,kategori,satuan,satuan_norm,harga_jual,harga_belum_diisi,stok_saat_ini,stok_minimum,is_low_stock
+PRD001,Amlodipin 5mg,Obat Tekanan,Strip,strip,5000,0,24,10,0
+PRD002,Amlodipin 10 mg,Obat Tekanan,Strip,strip,10000,0,18,8,0
+PRD003,Acetylcystein,Obat Batuk Berdahak,Strip,strip,15000,0,14,5,0
+PRD004,Aciclovir 200 mg,Anti Virus,Strip,strip,8000,0,12,5,0
+PRD005,Allopurinol 100 mg,Obat Asam Urat,Strip,strip,3000,0,30,10,0
+PRD006,Allopurinol 300 mg,Obat Asam Urat,Strip,strip,7000,0,16,5,0
+PRD007,Ambroxol Tablet,Obat Batuk Berdahak,Strip,strip,3000,0,3,10,1
+PRD008,Antalgin Tablet,Obat Nyeri,Strip,strip,5000,0,20,8,0
+PRD009,Asam Mefenamat,Obat Nyeri,Strip,strip,5000,0,25,10,0
+PRD010,Aspilets,Obat Pengencer Darah,Strip,strip,8000,0,15,5,0
+PRD011,Atorvastatin 10 mg,Obat Kolestrol,Strip,strip,27000,0,11,5,0
+PRD012,Atorvastatin 20 mg,Obat Kolestrol,Strip,strip,20000,0,10,5,0
+PRD013,Betahistine Maleate,Obat Vertigo,Strip,strip,8000,0,12,5,0
+PRD014,Bisoprolol 5 mg,Obat Tekanan,Strip,strip,10000,0,14,5,0
+PRD015,Candesartan 8 mg (dexa),Obat Tekanan,Strip,strip,15000,0,10,5,0
+PRD016,Candesartan 8 mg (HJ),Obat Tekanan,Strip,strip,25000,0,9,5,0
+PRD017,Candesartan 16mg (HJ),Obat Tekanan,Strip,strip,50000,0,8,5,0
+PRD018,Captopril 25 mg,Obat Tekanan,Strip,strip,2000,0,2,10,1
+PRD019,Captopril 50 mg,Obat Tekanan,Strip,strip,3000,0,18,8,0
+PRD020,"Carbidu 0,5mg",Obat Radang,Strip,strip,3000,0,20,8,0
+PRD021,"Carbidu 0,75 mg",Obat Radang,Strip,strip,5000,0,15,5,0
+PRD022,entrostop tab,Obat Pencernaan,strip,strip,10000,0,19,8,0
+PRD023,kassa steril,Alat Kesehatan,box,box,10000,0,12,5,0
+PRD024,my baby telon hijau 60 ml,Perawatan & Minyak,btl,btl,18000,0,14,5,0
+PRD025,sangobion,Vitamin & Suplemen,strip,strip,26000,0,16,5,0
+PRD026,neo rheumacyl,Obat Nyeri,strip,strip,6000,0,22,8,0
+PRD027,Paramex tab,Obat Nyeri,strip,strip,3000,0,28,10,0
+PRD028,minyak GPU 30 ml,Perawatan & Minyak,btl,btl,11000,0,15,5,0
+PRD029,freshcare smash strong,Perawatan & Minyak,pcs,pcs,15000,0,18,6,0
+PRD030,OBH Combi menthol,Obat Batuk Berdahak,btl,btl,20000,0,12,5,0
+PRD031,Antangin cair,Obat Herbal,bks,bks,4000,0,35,10,0
+PRD032,Hufagriph Bp hijau,Obat Batuk Berdahak,btl,btl,22000,0,11,5,0
+PRD033,tespek (andalan),Alat Kesehatan,pcs,pcs,5000,0,20,5,0
+PRD034,vitacimin,Vitamin & Suplemen,strip,strip,2000,0,40,12,0
+PRD035,counterpain 15 gr,Obat Nyeri,tube,tube,31000,0,10,5,0
+PRD036,salonpas hot,Obat Nyeri,bks,bks,8000,0,24,8,0
+PRD037,sanmol syr,Obat Nyeri,btl,btl,23000,0,14,5,0
+PRD038,vitamin c 1000+collagen,Vitamin & Suplemen,box,box,10000,0,11,5,0
+PRD039,tespek (Compact),Alat Kesehatan,pcs,pcs,27000,0,9,5,0
+PRD040,tespek (andalan),Alat Kesehatan,pcs,pcs,5000,0,15,5,0
+PRD041,sarung tangan,Alat Kesehatan,pasang,pasang,2000,0,50,15,0
+PRD042,OBH Combi menthol 100 ml,Obat Batuk Berdahak,btl,btl,27000,0,10,5,0
+PRD043,Polident Freshmint 60gr,Perawatan Gigi & Mulut,tube,tube,0,1,1,5,1
+PRD044,dexteem plus,Obat Alergi & Radang,box,box,0,1,1,5,1
+PRD045,kaditic tab,Obat Nyeri,box,box,0,1,5,5,0
+PRD046,betason-n,Obat Kulit,tube,tube,0,1,6,5,0
+PRD047,Anakonidin OBH 60 ml,Obat Batuk Berdahak,btl,btl,0,1,4,6,1
+PRD048,Anakonidin OBH 30 ml,Obat Batuk Berdahak,btl,btl,0,1,8,5,0
+PRD049,Hada Angin,Obat Herbal,box,box,0,1,6,5,0
+PRD050,Paramex tab,Obat Nyeri,box,box,0,1,6,5,0
+PRD051,"Hansaplast Roll 1,25 cm",Alat Kesehatan,pcs,pcs,0,1,12,5,0
+PRD052,Pratifar 20 mg,Obat Pencernaan,box,box,0,1,6,5,0
+PRD053,mirasic tab,Obat Nyeri,box,box,0,1,7,5,0
+PRD054,pi kang shuang,Obat Kulit,tube,tube,0,1,9,5,0
+PRD055,Sarung tangan nitrile,Alat Kesehatan,box,box,0,1,8,5,0
+PRD056,Sucralfate syr,Obat Pencernaan,btl,btl,0,1,10,5,0
+PRD057,polisylane tab,Obat Pencernaan,box,box,0,1,6,5,0
+PRD058,ibuprofen 400 mg,Obat Nyeri,box,box,0,1,7,5,0
+PRD059,metformin 500 mg,Obat Diabetes,box,box,0,1,8,5,0
+PRD060,bisolvon kids syr,Obat Batuk Berdahak,btl,btl,0,1,7,5,0
+PRD061,freshmag 200 ml,Obat Pencernaan,btl,btl,0,1,6,5,0
+PRD062,zymuno 200 ml,Vitamin & Suplemen,btl,btl,0,1,6,5,0
