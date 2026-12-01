@@ -1,0 +1,21 @@
+{
+  "name": "apotek-afhiat-farma-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Backend Express.js & SQLite Apotek Afhiat Farma (A26-CS205)",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node server/index.js",
+    "bootstrap": "node scripts/bootstrap-db.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "better-sqlite3": "^11.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0"
+  }
+}
