@@ -7,7 +7,7 @@ set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 SITE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
-ORIG_DB="$(cd "$SITE_DIR/../database" && pwd)/apotek.db"
+ORIG_DB="$SITE_DIR/database/apotek.db"
 
 TEMP_DB=""
 SERVER_PID=""

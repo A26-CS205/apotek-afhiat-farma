@@ -3,6 +3,7 @@ dist/
 dist-static/
 .env
 *.log
+*.db
 *.db-wal
 *.db-shm
 __pycache__/
