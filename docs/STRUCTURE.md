@@ -30,27 +30,33 @@
 
 ### 3. Struktur Direktori Proyek
 ```text
-Shared/proyek-apotek-sehat-bersama/
-├── docs/                      # [Pemilik: Web Planner]
+apotek-afhiat-farma/
+├── docs/                      # [Pemilik: Web Planner & Designer]
 │   ├── PRD.md                 # Kebutuhan sistem Capstone A26-CS205
-│   ├── CONTENT.md             # Data riil 4 dataset & naskah antarmuka
-│   ├── DESIGN.md              # Panduan visual Deep Maroon, logo, concave sidebar
+│   ├── CONTENT.md             # Data riil dataset & naskah antarmuka
+│   ├── DESIGN.md              # Panduan visual Dark Glassmorphism & aksen merah
 │   ├── tokens.css             # Variabel CSS 60-30-10
-│   ├── DATABASE.md            # Skema SQLite selaras 4 dataset
+│   ├── DATABASE.md            # Skema SQLite selaras dataset
 │   ├── STRUCTURE.md           # Arsitektur React + Express + Python FastAPI/Flask
-│   └── ACCEPTANCE.md          # Checklist uji fungsional & integrasi
-├── design/                    # [Pemilik: Web Designer]
-├── database/                  # [Pemilik: Agen Database]
-│   ├── schema.sql
-│   ├── seed.sql
-│   └── db.js
-├── ai-service/                # [Pemilik: AE & DS] (Opsional/terpisah di repo tim)
-│   ├── app.py                 # FastAPI / Flask REST API prediksi + chatbot
-│   ├── requirements.txt
-│   └── models/
-├── site/                      # [Pemilik: Web Builder / FS]
+│   ├── ACCEPTANCE.md          # Checklist uji fungsional & integrasi
+│   ├── design/png/            # Acuan visual desktop & mobile
+│   └── reports/               # Laporan audit & review
+├── backend/                   # [Pemilik: Database & Web Builder]
 │   ├── package.json
-│   ├── server/                # Express.js API & Route Handler
+│   ├── database/              # schema.sql, seed.sql, db.js
+│   ├── scripts/               # bootstrap-db.js & test-api.sh
+│   └── server/                # Express.js API, middleware & route handler
+├── machine-learning/          # [Pemilik: AI & Data Engineer]
+│   ├── data/                  # Dataset bersih & histori penjualan
+│   ├── models/                # Model terlatih & evaluation_report.json
+│   └── scripts/               # Pelatihan, evaluasi & aturan pengadaan
+├── genai/                     # [Pemilik: AI & Data Engineer]
+│   ├── api/                   # FastAPI / Flask REST API prediksi + chatbot
+│   ├── scripts/
+│   └── HANDOFF_AI.md
+├── frontend/                  # [Pemilik: Web Builder / FS]
+│   ├── package.json
+│   ├── PROGRESS.md
 │   └── src/                   # Halaman & komponen React
 │       ├── views/
 │       │   ├── LoginView.jsx
@@ -60,12 +66,14 @@ Shared/proyek-apotek-sehat-bersama/
 │       │   ├── StockOutView.jsx
 │       │   ├── StockHistoryView.jsx
 │       │   ├── ProcurementView.jsx
-│       │   └── SuppliersView.jsx
+│       │   ├── SuppliersView.jsx
+│       │   └── PanduanView.jsx
 │       └── components/
-│           ├── Sidebar.jsx            # Concave cutout sidebar
+│           ├── Sidebar.jsx            # Floating glass sidebar & mobile dock
 │           ├── TopNavbar.jsx
-│           └── StatusDot.jsx          # (ChatbotWidget dihapus sesuai revisi 2026-11-30)
-└── reports/                   # [Pemilik: Reviewer]
+│           ├── StockInModal.jsx
+│           └── StatusDot.jsx
+└── check.sh                   # Skrip pemeriksaan build frontend & sintaks backend
 ```
 
 ---

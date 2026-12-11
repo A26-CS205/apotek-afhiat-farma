@@ -1,7 +1,7 @@
 # PROGRESS — Apotek Afhiat Farma (Web Builder)
 
-Proyek: `Shared/proyek-apotek-sehat-bersama/` — aplikasi stok & pengadaan obat.
-Milik folder ini: `site/` saja. Folder `docs/`, `design/`, `database/`, `ai-data/` tidak diubah.
+Proyek: `apotek-afhiat-farma` — aplikasi stok & pengadaan obat.
+Struktur kode aplikasi berada pada folder `frontend/` (React + Vite + Tailwind CSS) dan `backend/` (Express.js + SQLite).
 
 ---
 
@@ -9,37 +9,43 @@ Milik folder ini: `site/` saja. Folder `docs/`, `design/`, `database/`, `ai-data
 
 | Bagian | Status | Berkas | Catatan |
 |---|---|---|---|
-| Kerangka frontend (React + Vite + Tailwind) | Selesai | `site/vite.config.mjs`, `site/tailwind.config.cjs`, `site/src/index.css` | Token warna diambil dari `docs/tokens.css` (disalin ke `site/src/styles/tokens.css`) |
-| Backend Express.js + SQLite | Selesai | `site/server/index.js`, `site/server/db.js` | Memakai `database/db.js` & `database/seed.sql` milik Agen Database |
-| Login (ADM-01 / STF-01) + token sesi | Selesai | `site/server/routes/auth.js`, `site/src/views/LoginView.jsx` | Argon2id, rate-limit 10 permintaan/15 menit |
-| Dasbor utama (KPI, low-stock, insight, ringkasan AI) | Selesai | `site/src/views/DashboardView.jsx`, `site/server/routes/dashboard.js` | Border kiri 4px + titik status 6px, tanpa balok pastel |
-| CRUD produk | Selesai | `site/src/views/ProductsView.jsx`, `site/server/routes/products.js` | Validasi kolom wajib + pagination + filter kategori |
-| Stok masuk | Selesai | `site/src/views/StockInView.jsx`, `site/server/routes/stock.js` | Transaksi atomik, jumlah > 0, simulasi stok |
-| Stok keluar | Selesai | `site/src/views/StockOutView.jsx`, `site/server/routes/stock.js` | Validasi 4 alasan + cek stok tersedia |
-| Riwayat stok & penjualan + CSV | Selesai | `site/src/views/StockHistoryView.jsx`, `site/server/routes/history.js` | Log gabungan penjualan/stok masuk/stok keluar |
-| Rekomendasi pengadaan (AI) | Selesai | `site/src/views/ProcurementView.jsx`, `site/server/routes/procurement.js` | Panggil `POST /api/ai/procurement` (ai-data/api/app.py) + cache tabel `procurement_recommendations` |
-| Chatbot GenAI | Selesai | `site/src/components/ChatbotWidget.jsx`, `site/server/routes/chatbot.js` | Panggil `POST /api/ai/chatbot`, pesan fallback resmi bila layanan mati |
-| CRUD supplier | Selesai | `site/src/views/SuppliersView.jsx`, `site/server/routes/suppliers.js` | 5 PBF resmi + KPI lead time |
-| Panduan Penggunaan | Selesai | `site/src/views/PanduanView.jsx` | Rujukan fitur untuk pengelola; juga tersedia lewat tombol Panduan di panel chatbot |
-| Integrasi AI Python | Selesai | `site/server/services/aiClient.js` | Kontrak sesuai `ai-data/HANDOFF_AI.md` bagian 4 |
+| Kerangka frontend (React + Vite + Tailwind) | Selesai | `frontend/vite.config.mjs`, `frontend/tailwind.config.cjs`, `frontend/src/index.css` | Token warna diambil dari `docs/tokens.css` (disalin ke `frontend/src/styles/tokens.css`) |
+| Backend Express.js + SQLite | Selesai | `backend/server/index.js`, `backend/server/db.js` | Memakai `backend/database/db.js` & `backend/database/seed.sql` |
+| Login (ADM-01 / STF-01) + token sesi | Selesai | `backend/server/routes/auth.js`, `frontend/src/views/LoginView.jsx` | Argon2id, rate-limit 10 permintaan/15 menit |
+| Dasbor utama (KPI, low-stock, insight, ringkasan AI) | Selesai | `frontend/src/views/DashboardView.jsx`, `backend/server/routes/dashboard.js` | Border kiri 4px + titik status 6px, tanpa balok pastel |
+| CRUD produk | Selesai | `frontend/src/views/ProductsView.jsx`, `backend/server/routes/products.js` | Validasi kolom wajib + pagination + filter kategori |
+| Stok masuk | Selesai | `frontend/src/views/StockInView.jsx`, `backend/server/routes/stock.js` | Transaksi atomik, jumlah > 0, simulasi stok |
+| Stok keluar | Selesai | `frontend/src/views/StockOutView.jsx`, `backend/server/routes/stock.js` | Validasi 4 alasan + cek stok tersedia |
+| Riwayat stok & penjualan + CSV | Selesai | `frontend/src/views/StockHistoryView.jsx`, `backend/server/routes/history.js` | Log gabungan penjualan/stok masuk/stok keluar |
+| Rekomendasi pengadaan (AI) | Selesai | `frontend/src/views/ProcurementView.jsx`, `backend/server/routes/procurement.js` | Panggil `POST /api/ai/procurement` (`genai/api/app.py`) + cache tabel `procurement_recommendations` |
+| Chatbot GenAI | Selesai | `frontend/src/components/ChatbotWidget.jsx`, `backend/server/routes/chatbot.js` | Panggil `POST /api/ai/chatbot`, pesan fallback resmi bila layanan mati |
+| CRUD supplier | Selesai | `frontend/src/views/SuppliersView.jsx`, `backend/server/routes/suppliers.js` | 5 PBF resmi + KPI lead time |
+| Panduan Penggunaan | Selesai | `frontend/src/views/PanduanView.jsx` | Rujukan fitur untuk pengelola; juga tersedia lewat tombol Panduan di panel chatbot |
+| Integrasi AI Python | Selesai | `backend/server/services/aiClient.js` | Kontrak sesuai `genai/HANDOFF_AI.md` bagian 4 |
 
 ---
 
 ## Cara Menjalankan
 
 ```bash
-cd Shared/proyek-apotek-sehat-bersama/site
+# 1. Jalankan backend
+cd backend
 npm install
-npm run bootstrap     # membuat database/apotek.db + hash Argon2id akun demo
-npm run dev           # backend :3001 + frontend :5173 (proxy /api)
+npm run bootstrap     # membuat backend/database/apotek.db + hash Argon2id akun demo
+npm run dev           # backend berjalan di :3001
+
+# 2. Jalankan frontend (terminal baru dari root repo)
+cd frontend
+npm install
+npm run dev           # frontend berjalan di :5173 (proxy /api ke :3001)
 ```
 
-Layanan AI Python dijalankan terpisah dari folder proyek:
+Layanan AI Python dijalankan terpisah dari folder `genai/api/`:
 
 ```bash
-cd Shared/proyek-apotek-sehat-bersama/ai-data
-python3 api/app.py            # mode fallback stdlib (tanpa pip)
-# atau: uvicorn api.app:app --host 127.0.0.1 --port 8000
+cd genai/api
+python3 app.py                # mode fallback stdlib (tanpa pip)
+# atau: uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
 Tanpa layanan AI, aplikasi tetap berjalan: halaman Pengadaan memakai perhitungan cadangan
@@ -51,20 +57,20 @@ Akun demo: `ADM-01` / `pengelola` (Pemilik/APJ) dan `STF-01` / `staf` (Pengelola
 
 ## Verifikasi yang Sudah Dijalankan
 
-- `npm run bootstrap` → `database/apotek.db` terbentuk dari `schema.sql` + `seed.sql`
-  (62 produk, 5 supplier, 21 penjualan, 20 stok masuk, 9 stok keluar), hash Argon2id terisi.
+- `npm run bootstrap` → `backend/database/apotek.db` terbentuk dari `schema.sql` + `seed.sql`
+  (658 produk `PRD001`–`PRD658`, 5 supplier, 21 penjualan, 20 stok masuk, 9 stok keluar), hash Argon2id terisi.
 - Login benar & salah, endpoint CRUD produk/supplier, stok masuk/keluar (termasuk tolak
   jumlah 0 dan melebihi stok), riwayat & unduh CSV — semuanya melalui REST API lokal.
 - `POST /api/procurement/refresh` → sumber `ai_service` dengan model `Ridge` saat layanan
   Python hidup; `local_fallback` (MovingAverage) saat layanan dimatikan.
 - `POST /api/chatbot` → jawaban dari knowledge base dokumen saat `GENAI_API_KEY` kosong.
 - `npx vite build` → berhasil (tanpa error).
-- `./scripts/test-api.sh` → 26/26 PASS pada DB uji sementara terisolasi di `/tmp` (login
+- `bash backend/scripts/test-api.sh` → 26/26 PASS pada DB uji sementara terisolasi di `/tmp` (login
   benar/salah/kosong, otorisasi token, CRUD produk, validasi kolom wajib termasuk
   `harga_jual`/`stok_minimum` kosong, stok masuk/keluar termasuk tolak jumlah 0 & melebihi
   stok, perhitungan stok otomatis, riwayat, unduh CSV, dasbor, status & refresh AI,
-  chatbot, hapus data uji), sehingga `database/apotek.db` tetap bersih di 62 produk.
-- `./check.sh` → build frontend + syntax check backend lulus.
+  chatbot, hapus data uji), sehingga `backend/database/apotek.db` tetap bersih di 658 produk.
+- `./check.sh` → build frontend (`frontend/`) + syntax check backend (`backend/`) lulus.
 - Uji tampilan lewat browser pada `1280x800` dan `360x812`:
   - Perbaikan 5 BLOCKER & 5 MINOR dari `reports/review-1.md`:
     1. Kontras judul & subjudul header Chatbot putih di atas `#800008` (`--color-primary-foreground-rgb`, `:where(h1,h2,h3)`).
@@ -158,6 +164,6 @@ Akun demo: `ADM-01` / `pengelola` (Pemilik/APJ) dan `STF-01` / `staf` (Pengelola
 
 - Harga jual `PRD043`–`PRD062` bernilai 0 sesuai `database/seed.sql` (kolom harga tidak
   tersedia pada dataset stok masuk/keluar); dapat dilengkapi lewat Edit Produk.
-- Metrik evaluasi model berasal dari data simulasi 30 hari (`ai-data/HANDOFF_AI.md` bagian 1).
-- `database/apotek.db` adalah berkas hasil build; file ini dapat dihapus lalu dibuat ulang
-  dengan `npm run bootstrap`.
+- Metrik evaluasi model berasal dari data simulasi 30 hari (`genai/HANDOFF_AI.md` bagian 1).
+- `backend/database/apotek.db` adalah berkas hasil build; file ini dapat dihapus lalu dibuat ulang
+  dengan `npm run bootstrap` di folder `backend/`.
