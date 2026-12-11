@@ -13,15 +13,20 @@ const { getDb } = require('../db');
 const aiClient = require('../services/aiClient');
 const { hitungRekomendasi } = require('../services/procurementFallback');
 
-const EVAL_REPORT_PATH = path.resolve(__dirname, '../../../ai-data/models/evaluation_report.json');
+const EVAL_REPORT_CANDIDATES = [
+  path.resolve(__dirname, '../../../machine-learning/models/evaluation_report.json'),
+  path.resolve(__dirname, '../../../ai-data/models/evaluation_report.json'),
+];
 
 function readEvaluationFallback() {
-  try {
-    if (fs.existsSync(EVAL_REPORT_PATH)) {
-      return JSON.parse(fs.readFileSync(EVAL_REPORT_PATH, 'utf8'));
+  for (const reportPath of EVAL_REPORT_CANDIDATES) {
+    try {
+      if (fs.existsSync(reportPath)) {
+        return JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+      }
+    } catch (err) {
+      // abaikan jika file belum ada atau tidak valid
     }
-  } catch (err) {
-    // abaikan jika file belum ada atau tidak valid
   }
   return null;
 }
