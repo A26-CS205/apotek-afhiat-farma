@@ -17,13 +17,22 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 AI_DATA_DIR = Path(__file__).resolve().parents[1]
-SCRIPTS_DIR = AI_DATA_DIR / "scripts"
-DATA_DIR = AI_DATA_DIR / "data"
-MODELS_DIR = AI_DATA_DIR / "models"
-DEFAULT_DB_PATH = AI_DATA_DIR.parent / "database" / "apotek.db"
+REPO_ROOT = AI_DATA_DIR.parent
+ML_DIR = REPO_ROOT / "machine-learning"
 
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
+SCRIPTS_DIR = AI_DATA_DIR / "scripts"
+ML_SCRIPTS_DIR = ML_DIR / "scripts"
+DATA_DIR = ML_DIR / "data" if (ML_DIR / "data").exists() else AI_DATA_DIR / "data"
+MODELS_DIR = ML_DIR / "models" if (ML_DIR / "models").exists() else AI_DATA_DIR / "models"
+DEFAULT_DB_PATH = (
+    REPO_ROOT / "backend" / "database" / "apotek.db"
+    if (REPO_ROOT / "backend" / "database").exists()
+    else REPO_ROOT / "database" / "apotek.db"
+)
+
+for _script_dir in (SCRIPTS_DIR, ML_SCRIPTS_DIR):
+    if _script_dir.exists() and str(_script_dir) not in sys.path:
+        sys.path.insert(0, str(_script_dir))
 
 from chatbot_engine import answer_chatbot  # noqa: E402
 from procurement_rules import calculate_procurement_item  # noqa: E402

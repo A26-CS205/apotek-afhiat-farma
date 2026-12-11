@@ -144,18 +144,31 @@ Chatbot GenAI Panduan Penggunaan Website.
 ---
 
 ## 5. Cara Menjalankan Layanan AI
-1. **Mode FastAPI / Uvicorn (disarankan jika dependensi di `api/requirements.txt` sudah terpasang):**
+Dari root repositori GitHub (`apotek-afhiat-farma/`):
+1. **Mode FastAPI / Uvicorn (disarankan jika dependensi di `genai/api/requirements.txt` sudah terpasang):**
    ```bash
-   cd Shared/proyek-apotek-sehat-bersama/ai-data
-   pip install -r api/requirements.txt
-   uvicorn api.app:app --host 127.0.0.1 --port 8000
+   pip install -r genai/api/requirements.txt
+   uvicorn genai.api.app:app --host 127.0.0.1 --port 8000
    ```
 2. **Mode Fallback Stdlib Python (tanpa instalasi `pip` tambahan):**
    ```bash
-   cd Shared/proyek-apotek-sehat-bersama/ai-data
-   python3 api/app.py
+   python3 genai/api/app.py
    ```
 3. **Menjalankan Pengujian API Otomatis:**
    ```bash
-   python3 Shared/proyek-apotek-sehat-bersama/ai-data/scripts/test_api.py
+   python3 genai/scripts/test_api.py
    ```
+
+---
+
+## 6. Kontrak Layanan AI Resmi & Penyelarasan Branch Tim
+Untuk mencegah bentrok port dan perbedaan kontrak antar-branch (temuan Audit Review-5):
+1. **Layanan AI Resmi Tunggal (`Port 8000`):** `genai/api/app.py` adalah satu-satunya *gateway* REST API AI resmi yang dikonsumsi oleh backend Express (`backend/server/services/aiClient.js`) melalui 4 endpoint tetap:
+   - `GET /health`
+   - `POST /api/ai/procurement`
+   - `GET /api/ai/insights`
+   - `POST /api/ai/chatbot`
+2. **Lokasi Kanonik Data, Skrip, dan Model:** `genai/api/app.py` membaca modul ML dari `machine-learning/scripts/` (`procurement_rules.py`, `train_evaluate.py`), dataset dari `machine-learning/data/`, artefak model dari `machine-learning/models/` (`best_procurement_model.json`, `evaluation_report.json`), serta database dari `backend/database/apotek.db` (mode *read-only*, otomatis fallback ke CSV jika DB belum ada).
+3. **Aturan Integrasi Branch `feature/demand-forecasting-api`:**
+   - Layanan di branch tersebut (`machine-learning/app/main.py` dengan endpoint `POST /api/v1/predict` berbasis CatBoost Hurdle / LightGBM Tweedie 28 hari) **tidak boleh** dijalankan terpisah sebagai pengganti port `8000` karena skema request/response-nya berbeda dengan `aiClient.js`.
+   - Jika model `catboost_hurdle` / `lgbm_tweedie` dari branch tersebut digabungkan ke `main`, mesin prediksinya harus diintegrasikan sebagai opsi *predictor* di belakang `POST /api/ai/procurement` dengan format output standar `recommendations[]` (`prediksi_harian`, `prediksi_kebutuhan`, `safety_stock`, `lead_time_hari`, `reorder_point`, `rekomendasi_beli`, `status_prioritas`, `metode_prediksi`).

@@ -41,9 +41,9 @@ def main() -> None:
         assert code == 200 and res["eda_summary"]["inventory_overview"]["total_sku"] == 62
         assert len(res["model_evaluation"]["models_comparison"]) == 3
 
-        # 3. Procurement (tanpa payload -> baca 62 SKU dari clean_csv_seed)
+        # 3. Procurement (tanpa payload -> baca 658 SKU dari sqlite atau 62 SKU dari clean_csv_seed)
         code, proc_default = request_json(f"{base}/api/ai/procurement", method="POST", body={})
-        assert code == 200 and proc_default["summary"]["total_produk"] == 62
+        assert code == 200 and proc_default["summary"]["total_produk"] >= 62
         assert proc_default["summary"]["kritis"] >= 5
 
         # 4. Procurement (dengan payload histori 8 hari -> jalur ML Ridge aktif)
